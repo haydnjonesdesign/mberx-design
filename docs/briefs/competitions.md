@@ -91,7 +91,7 @@ The landing screen carries the title, ladder, members and statistics widget, plu
 
 ## 7. Components and patterns
 
-Use the dark HeroUI direction in `DESIGN.md`. Search the library before custom work and name the candidate checked. No MberX comp-specific component source exists yet.
+Use the dark HeroUI direction. Search the library before custom work and name the candidate checked. No MberX comp-specific component source exists yet.
 
 | Pattern / component | Direction | Source or rationale | Design notes |
 |---|---|---|---|
@@ -122,12 +122,12 @@ Icons: HeroUI Icons first, Lucide only as fallback. Do not rebuild a component t
 - **Language / locale:** Australian English. Dates as `14 Nov 2026`; times in AEST/AEDT (Sydney).
 - **Tone:** Matey, confident, quick-witted. Sports-bar energy, never casino energy.
 - **Terminology:** **My comps**, **comp**, **competition**, **player/tipper**, **captain**, **ladder**, **tip**, **fixture**, **round**, **Chat**. Make clear one master card serves every comp.
-- **Content constraints:** Sentence case. Full stops in helper text, none in one-sentence buttons. Follow the compliance guardrails in `AGENTS.md`. No betting or wagering language, odds, cash-out language or winning claims.
+- **Content constraints:** Sentence case. Full stops in helper text, none in one-sentence buttons. No betting or wagering language, odds, cash-out language or winning claims.
 - **Copy to explore:** Illustrative only: "My comps" and "One set of tips. Every comp you're in gets them." Align final copy to the PIN, reward-text and season-reset rules.
 
 ## 9. Design-system requirements
 
-- Follow `AGENTS.md` and `DESIGN.md`; dark theme only.
+- Dark theme only.
 - Search HeroUI before custom UI; name the candidate and explain any mismatch.
 - Use library components and semantic colour, spacing, radius, type and effect tokens. No hardcoded values where a token exists.
 - Keep instances linked, use Auto Layout, and name frames and layers semantically.
@@ -156,7 +156,6 @@ Icons: HeroUI Icons first, Lucide only as fallback. Do not rebuild a component t
   - Tipping is per code, not per comp. One master card serves all comps; never design duplicate per-comp tips.
   - Comp sentiment percentages appear only after the round locks.
   - AFL and NRL only. No extra sports, Flexi, Streak, odds, paid entry, ads or editorial carousel.
-  - Do not invent social, membership, permission, discovery or admin behaviour beyond these decisions and `AGENTS.md`.
 - **Dependencies:** Agreed score and margin source of truth; logo upload and corporate brand rules.
 - **Open questions:**
 
@@ -207,3 +206,8 @@ Verify the target file and team conventions before starting.
 - [ ] HeroUI candidates were checked; deviations are explained.
 - [ ] Dark theme, Australian English and MberX terminology are reflected.
 - [ ] Open decisions remain visible rather than silently resolved.
+
+## 13. References
+
+- ESPN Footy Tips (A league soccer) has been documented in our [Figma Design Research file](https://www.figma.com/design/D5i0aM3SFjjTiN3icuRaHb/Design-Research?node-id=99-104&t=dNeOpTcO8mJeOcze-1). It should be used as functional references rather than stylistic.
+- Sleeper.com (NBA) has been documented in our [Figma Design Research file](https://www.figma.com/design/D5i0aM3SFjjTiN3icuRaHb/Design-Research?node-id=99-104&t=dNeOpTcO8mJeOcze-1). It should be used for stylistic references. 

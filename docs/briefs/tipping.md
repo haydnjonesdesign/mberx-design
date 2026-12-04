@@ -90,7 +90,7 @@ Game Center is a separate screen reached from a single fixture. It is reference 
 
 ## 7. Components and patterns
 
-Use the MberX dark HeroUI design system described in `DESIGN.md`. Check the attached HeroUI library for each concept before creating custom patterns; name any library candidate checked and explain any mismatch in the design handoff.
+Use the MberX dark HeroUI design system. Check the attached HeroUI library for each concept before creating custom patterns; name any library candidate checked and explain any mismatch in the design handoff.
 
 | Pattern / component | Direction | Existing source or rationale | Design notes |
 |---|---|---|---|
@@ -119,8 +119,8 @@ Icons: HeroUI Icons first; Lucide only when HeroUI has no suitable icon.
 - **Language / locale:** Australian English. Dates use `14 Nov 2026`; times use AEST/AEDT (Sydney time).
 - **Tone:** Matey, confident and brief. Football can be funny; never make fun of money or someone losing.
 - **Terminology:** “Tip”, “fixture”, “round”, “lockout”, “Game Center”, “AFL”, “NRL”, “comp”. One set of tips serves every comp.
-- **Content constraints:** Sentence case. Full stops in helper text; none in one-sentence buttons. Compliance guardrails in `AGENTS.md` apply.
-- **Words to avoid:** odds, bet, punt, price, wager, stake, deposit, cash out, “free money”, “guaranteed win”, “beat the bookies”, and market language.
+- **Content constraints:** Sentence case. Full stops in helper text; none in one-sentence buttons. 
+- **Words to avoid:** odds, bet, punt, price, wager, stake, deposit, cash out, “free money”, “guarant eed win”, “beat the bookies”, and market language.
 - **Illustrative copy:** “One set of tips. Every comp you're in gets them.” / “3 of 8 picked” / “Tips are in for Round 14.” / Game Center: “Last five” and “None listed” rather than “No injuries”.
 - **Game Center language:** Describe teams and players factually. No odds, favouritism, “should win”, tips or predictions of the player's own pick.
 
@@ -242,3 +242,9 @@ Recommended page structure; verify the target Figma file before starting.
 - [ ] Existing HeroUI patterns are reused or adaptation/new work is explained.
 - [ ] Dark theme and Sydney time are reflected.
 - [ ] The draw-result rule remains an explicit product question until decided.
+
+## 13. References
+
+- ESPN Footy Tips (A league soccer) has been documented in our [Figma Design Research file](https://www.figma.com/design/D5i0aM3SFjjTiN3icuRaHb/Design-Research?node-id=99-104&t=dNeOpTcO8mJeOcze-1). It should be used as functional references rather than stylistic.
+- Sleeper.com (NBA) has been documented in our [Figma Design Research file](https://www.figma.com/design/D5i0aM3SFjjTiN3icuRaHb/Design-Research?node-id=99-104&t=dNeOpTcO8mJeOcze-1). It should be used for stylistic references. 
+

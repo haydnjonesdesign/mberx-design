@@ -1,0 +1,514 @@
+{
+  "fileKey": "6QIQq5aKopko0N8xl9DO2i",
+  "reviewedAt": "2026-11-30",
+  "scope": { "page": "03 Mobile", "frames": 30, "reviewed": 25, "flows": 1 },
+  "stage": "near-final",
+  "brief": "docs/briefs/tipping.md",
+  "verdict": {
+    "summary": "The weekly loop is recognisable and the fixture card is the strongest thing in the file, but the design does not pass the brief. The margin mechanic is built for the wrong rounds (mid-season, first and last match, pre-filled 0) and absent from the grand final; the screens carry betting-market framing (Favourite, Fav, Odds against, pre-lockout percentages) that the brief and AGENTS.md forbid; named states (void, postponed, locked-without-tip, submit failure, Game Center partial/error) are missing; and there is no web design at all.",
+    "scorecard": [
+      { "dimension": "goal_fit", "rating": "at_risk", "met": 0, "partial": 2, "notMet": 2 },
+      { "dimension": "flow_completeness", "rating": "at_risk", "met": 0, "partial": 1, "notMet": 0 },
+      { "dimension": "state_coverage", "rating": "at_risk", "met": 0, "partial": 2, "notMet": 2 },
+      { "dimension": "comprehension_hierarchy", "rating": "adequate", "met": 0, "partial": 2, "notMet": 1 },
+      { "dimension": "consistency_system", "rating": "at_risk", "met": 0, "partial": 2, "notMet": 1 },
+      { "dimension": "content_messaging", "rating": "at_risk", "met": 1, "partial": 1, "notMet": 1 },
+      { "dimension": "accessibility_approx", "rating": "at_risk", "met": 0, "partial": 1, "notMet": 2 },
+      { "dimension": "build_readiness", "rating": "at_risk", "met": 0, "partial": 1, "notMet": 2 }
+    ]
+  },
+  "goals": {
+    "product": [
+      { "id": "P1", "statement": "Make the weekly tipping task quick and clear, because weekly tipping is the core MberX loop.", "source": "stated" },
+      { "id": "P2", "statement": "One master tipping card per code serves every comp the player is in.", "source": "stated" },
+      { "id": "P3", "statement": "Make the weekly rhythm legible: open, locked, live, results, with comp sentiment only after lockout.", "source": "stated" },
+      { "id": "P4", "statement": "Keep MberX non-betting: no odds, market language or favouritism framing.", "source": "stated" },
+      { "id": "P5", "statement": "Game Center gives pre-tip context without slowing tipping down.", "source": "stated" }
+    ],
+    "user": [
+      { "id": "U1", "statement": "Tip an open round fast, one-handed, ideally under 60 seconds.", "source": "stated" },
+      { "id": "U2", "statement": "Know which fixtures are open, locked, selected, live or resulted, and what I can do next.", "source": "stated" },
+      { "id": "U3", "statement": "Know whether I have fully or partly tipped before I submit.", "source": "stated" },
+      { "id": "U4", "statement": "In first and last rounds, give a winner and a margin without being handed a guessed number.", "source": "stated" },
+      { "id": "U5", "statement": "Understand that one set of tips covers all my comps.", "source": "stated" },
+      { "id": "U6", "statement": "Read results and points, including voids, byes and draws.", "source": "stated" },
+      { "id": "U7", "statement": "Get context on a match from Game Center and return to the same round with picks intact.", "source": "stated" },
+      { "id": "U8", "statement": "Switch code or leave without losing picks.", "source": "stated" }
+    ]
+  },
+  "criteria": [
+    { "id": "C1", "goal": "U1", "criterion": "Submit is reachable without scrolling past the fixture list, and the action states what it submits.", "evidence": ["336:30828"], "verdict": "partial", "confidence": "high" },
+    { "id": "C2", "goal": "U2", "criterion": "Every fixture state (open, selected, locked, live, resulted) is distinguishable and labelled.", "evidence": ["336:30828", "107:50128", "428:46233", "107:50130"], "verdict": "partial", "confidence": "high" },
+    { "id": "C3", "goal": "U3", "criterion": "A single, consistent count shows picked vs remaining and matches the visible picks.", "evidence": ["336:30828", "107:50128"], "verdict": "not_met", "confidence": "high" },
+    { "id": "C4", "goal": "U4", "criterion": "Margin appears only in first/last rounds, for every selected fixture, empty by default.", "evidence": ["336:30828", "107:50128", "252:8221", "447:19681"], "verdict": "not_met", "confidence": "high" },
+    { "id": "C5", "goal": "U5", "criterion": "Copy states that one set of tips covers every comp, at or before submission.", "evidence": ["77:27526"], "verdict": "not_met", "confidence": "high" },
+    { "id": "C6", "goal": "P1", "criterion": "Desktop designs exist and carry the same fixture and status information.", "evidence": ["2:3"], "verdict": "not_met", "confidence": "high" },
+    { "id": "C7", "goal": "U7", "criterion": "Game Center is reachable per fixture and shows both teams' win/loss, injuries and ladder position.", "evidence": ["336:63070"], "verdict": "partial", "confidence": "high" },
+    { "id": "C8", "goal": "P5", "criterion": "Game Center opens over the picks and returns to the same round.", "evidence": ["336:63070"], "verdict": "not_testable", "confidence": "medium" },
+    { "id": "C9", "goal": "U8", "criterion": "Switching codes or leaving with unsaved picks blocks, offers submit, and preserves the other code's round.", "evidence": ["76:22468", "286:15060"], "verdict": "partial", "confidence": "high" },
+    { "id": "C10", "goal": "P4", "criterion": "No odds, wager, favouritism or market framing anywhere in the flow.", "evidence": ["502:25185", "336:63070", "391:23894", "336:30828"], "verdict": "not_met", "confidence": "high" },
+    { "id": "C11", "goal": "U1", "criterion": "Submitting shows progress, blocks duplicate submission, and offers a retry on failure.", "evidence": ["107:50129", "428:46233"], "verdict": "partial", "confidence": "high" },
+    { "id": "C12", "goal": "U6", "criterion": "A bye names the team and is visually distinct from a missing fixture.", "evidence": ["336:30828", "530:25959"], "verdict": "partial", "confidence": "high" },
+    { "id": "C13", "goal": "U6", "criterion": "Void, postponed and abandoned fixtures state the reason and that nobody scores.", "evidence": ["428:46233", "107:50130"], "verdict": "not_met", "confidence": "high" },
+    { "id": "C14", "goal": "P1", "criterion": "Fixture labels use the brief's short codes (ADEL, BL, CARL...).", "evidence": ["336:30828"], "verdict": "not_met", "confidence": "high" },
+    { "id": "C15", "goal": "P1", "criterion": "Dark theme, Sydney time, 14 Nov 2026 date format.", "evidence": ["336:30828", "512:45647"], "verdict": "partial", "confidence": "high" },
+    { "id": "C16", "goal": "P1", "criterion": "Library instances, semantic tokens, Auto Layout, one H1 per screen.", "evidence": ["336:30828"], "verdict": "partial", "confidence": "high" }
+  ],
+  "findings": [
+    {
+      "id": "F01", "type": "content", "severity": "blocker",
+      "title": "Betting-market and favouritism framing",
+      "screens": [
+        { "name": "Tip / 01 Index / AFL", "nodeId": "502:25185", "url": "https://www.figma.com/design/6QIQq5aKopko0N8xl9DO2i/Tipping?node-id=502-25185" },
+        { "name": "Tip / 02 tipping open", "nodeId": "336:30828", "url": "https://www.figma.com/design/6QIQq5aKopko0N8xl9DO2i/Tipping?node-id=336-30828" },
+        { "name": "Tip / 04 game center", "nodeId": "336:63070", "url": "https://www.figma.com/design/6QIQq5aKopko0N8xl9DO2i/Tipping?node-id=336-63070" },
+        { "name": "Tip / 03 Auto tip", "nodeId": "391:23894", "url": "https://www.figma.com/design/6QIQq5aKopko0N8xl9DO2i/Tipping?node-id=391-23894" }
+      ],
+      "goal": "P4", "criterion": "C10",
+      "observed": "Game Center labels a 42%/54% split Favourite as a slider; home labels fixtures Favourite and Toughest pick with a Fav percentage column; Auto Tip offers Favourites and 'Underdogs - Odds against'. The GC split sums to 96.",
+      "evidenceTag": "O",
+      "whyItMatters": "AGENTS.md says MberX is not a betting product and lists odds and market language as forbidden; the brief repeats it. A percentage split labelled Favourite is a price in all but name and is the first thing a regulator or app reviewer would challenge.",
+      "recommendation": "Delete Favourite, Fav and Odds against. If the comp's view is needed, label it Comp tips and show it only after lockout.",
+      "confidence": "high", "owner": "product", "status": "open"
+    },
+    {
+      "id": "F02", "type": "content", "severity": "blocker",
+      "title": "Comp percentages shown before lockout",
+      "screens": [
+        { "name": "Tip / 02 tipping open", "nodeId": "336:30828", "url": "https://www.figma.com/design/6QIQq5aKopko0N8xl9DO2i/Tipping?node-id=336-30828" },
+        { "name": "Tip / 05 partial tips", "nodeId": "107:50128", "url": "https://www.figma.com/design/6QIQq5aKopko0N8xl9DO2i/Tipping?node-id=107-50128" }
+      ],
+      "goal": "P3", "criterion": "C10",
+      "observed": "Every open fixture carries a two-sided percentage (42%/58%) with a coloured split bar before any selection and before kickoff.",
+      "evidenceTag": "O",
+      "whyItMatters": "AGENTS.md and brief section 6/10 require comp sentiment to appear only after the round locks; showing it while tips are open also functions as consensus steering.",
+      "recommendation": "Hide the split until the fixture or round locks; after lockout show Comp tips 42/58 without a favourite label.",
+      "confidence": "high", "owner": "product", "status": "open"
+    },
+    {
+      "id": "F03", "type": "inconsistency", "severity": "blocker",
+      "title": "Margin required on mid-season fixtures and pre-filled with 0",
+      "screens": [
+        { "name": "Tip / 02 tipping open", "nodeId": "336:30828", "url": "https://www.figma.com/design/6QIQq5aKopko0N8xl9DO2i/Tipping?node-id=336-30828" },
+        { "name": "Tip / 05 partial tips", "nodeId": "107:50128", "url": "https://www.figma.com/design/6QIQq5aKopko0N8xl9DO2i/Tipping?node-id=107-50128" },
+        { "name": "1. Team picked, no margin", "nodeId": "252:8221", "url": "https://www.figma.com/design/6QIQq5aKopko0N8xl9DO2i/Tipping?node-id=252-8221" },
+        { "name": "4. Missing margin on submit", "nodeId": "252:9935", "url": "https://www.figma.com/design/6QIQq5aKopko0N8xl9DO2i/Tipping?node-id=252-9935" }
+      ],
+      "goal": "U4", "criterion": "C4",
+      "observed": "On Round 13 the first and last of eight fixtures show 'By what margin *' with a stepper at 0 and a clear control; no other fixture does. The explainer says 'first and last matches per round'. The missing-margin error state shows 0 in the field while saying 'Enter a margin'.",
+      "evidenceTag": "O",
+      "whyItMatters": "The rule is the first and last round of the season. Mid-season players would be prompted every week and the tie-breaker total used for ladder ranking would be wrong for everyone, while 0 is exactly the guessed default the brief forbids.",
+      "recommendation": "Show margin only in the season's first and last rounds, for every picked fixture, empty by default with a points unit and per-fixture validation. Remove the 0 and the clear affordance.",
+      "confidence": "high", "owner": "design", "status": "open"
+    },
+    {
+      "id": "F04", "type": "missing_state", "severity": "blocker",
+      "title": "Grand final has no margin input",
+      "screens": [{ "name": "3. Round 28 grand final", "nodeId": "447:19681", "url": "https://www.figma.com/design/6QIQq5aKopko0N8xl9DO2i/Tipping?node-id=447-19681" }],
+      "goal": "U4", "criterion": "C4",
+      "observed": "The Round 28 grand-final list has one fixture, Submit, and no margin field. Round 1 exists only as a home screen with no tipping list.",
+      "evidenceTag": "O",
+      "whyItMatters": "The last round is one of the two rounds where the margin is mandatory, so the deciding round cannot produce the tie-breaker.",
+      "recommendation": "Design first-round and last-round tipping lists explicitly with margin on every picked fixture.",
+      "confidence": "high", "owner": "design", "status": "open"
+    },
+    {
+      "id": "F05", "type": "flow_break", "severity": "blocker",
+      "title": "Leave guard discards picks instead of offering submit",
+      "screens": [{ "name": "Tip / 06 exit", "nodeId": "76:22468", "url": "https://www.figma.com/design/6QIQq5aKopko0N8xl9DO2i/Tipping?node-id=76-22468" }],
+      "goal": "U8", "criterion": "C9",
+      "observed": "Sheet says 'You've picked 4 out of 9 tips. If you leave now, your picks won't be saved.' with Keep tipping (primary) and Leave without saving (danger); no submit action.",
+      "evidenceTag": "O",
+      "whyItMatters": "Brief section 4 and 6 require submission before leaving or switching and explicitly say to offer Submit tips or Keep tipping and not to discard picks.",
+      "recommendation": "Primary action Submit N tips, secondary Keep tipping; reuse the same sheet for the AFL/NRL switch with the destination code named.",
+      "confidence": "high", "owner": "design", "status": "open"
+    },
+    {
+      "id": "F06", "type": "inconsistency", "severity": "blocker",
+      "title": "Auto Tip invents mechanics that contradict the decided comp rule",
+      "screens": [{ "name": "Tip / 03 Auto tip", "nodeId": "391:23894", "url": "https://www.figma.com/design/6QIQq5aKopko0N8xl9DO2i/Tipping?node-id=391-23894" }],
+      "goal": "P2", "criterion": "C10",
+      "observed": "Player-level Auto Tip sheet with Disable, Visitors rule (away teams), Roll the dice (random), Play it safe (favourites) and Underdogs (odds against).",
+      "evidenceTag": "O",
+      "whyItMatters": "The decided rule is a per-comp captain setting, binary: zero points or the away team. Random/favourites/underdogs are invented surface, Odds against is forbidden language, and one player switch cannot express six comps' rules.",
+      "recommendation": "Remove the sheet from tipping; show the comp's rule read-only and link to comp settings.",
+      "confidence": "high", "owner": "product", "status": "open"
+    },
+    {
+      "id": "F07", "type": "unclear", "severity": "blocker",
+      "title": "Drawn match asserts a scoring rule that is still open",
+      "screens": [{ "name": "Tip / 10 results", "nodeId": "107:50130", "url": "https://www.figma.com/design/6QIQq5aKopko0N8xl9DO2i/Tipping?node-id=107-50130" }],
+      "goal": "U6", "criterion": "C2",
+      "observed": "Essendon 12.10 (82) v Fremantle 11.16 (82) renders 'Draw, no points this game' with no result badge; the unresolved comment thread states a tipped draw earns a point and a green tick.",
+      "evidenceTag": "O",
+      "whyItMatters": "The brief lists drawn-match scoring as an open question and asks the design not to assume an answer; the file now contains two answers.",
+      "recommendation": "Remove the scoring assertion until product decides, then apply the same correct/incorrect vocabulary used elsewhere.",
+      "confidence": "high", "owner": "product", "status": "open"
+    },
+    {
+      "id": "F08", "type": "missing_screen", "severity": "blocker",
+      "title": "No desktop design",
+      "screens": [{ "name": "04 Webapp", "nodeId": "2:3", "url": "https://www.figma.com/design/6QIQq5aKopko0N8xl9DO2i/Tipping?node-id=2-3" }],
+      "goal": "P1", "criterion": "C6",
+      "observed": "Page 04 Webapp exists with zero nodes.",
+      "evidenceTag": "O",
+      "whyItMatters": "The brief covers mobile and web, requires equivalent information at both widths, and specifies a 03 Web page. Wider layout, sticky actions and Game Center on desktop are undecided.",
+      "recommendation": "Design the web set from the same fixture component, or explicitly descope web and update the brief.",
+      "confidence": "high", "owner": "product", "status": "open"
+    },
+    {
+      "id": "F09", "type": "inconsistency", "severity": "high",
+      "title": "Progress counters contradict each other and the picks",
+      "screens": [
+        { "name": "Tip / 02 tipping open", "nodeId": "336:30828", "url": "https://www.figma.com/design/6QIQq5aKopko0N8xl9DO2i/Tipping?node-id=336-30828" },
+        { "name": "Tip / 05 partial tips", "nodeId": "107:50128", "url": "https://www.figma.com/design/6QIQq5aKopko0N8xl9DO2i/Tipping?node-id=107-50128" }
+      ],
+      "goal": "U3", "criterion": "C3",
+      "observed": "Counters read Last week 3/9, Tips entered 4/8, This round 1/8; the partial frame shows three selected teams; results still reads 1/8 with five results; the season summary says 9/9 best round.",
+      "evidenceTag": "O",
+      "whyItMatters": "This row is the only answer to 'am I done?' before submitting, and it also contradicts the brief's eight-fixture round.",
+      "recommendation": "One count bound to the same state as the rows ('3 of 8 picked'), 8 fixtures, no competing counters.",
+      "confidence": "high", "owner": "design", "status": "open"
+    },
+    {
+      "id": "F10", "type": "a11y", "severity": "high",
+      "title": "Selection conveyed by colour only and collides with sentiment",
+      "screens": [{ "name": "Tip / 05 partial tips", "nodeId": "107:50128", "url": "https://www.figma.com/design/6QIQq5aKopko0N8xl9DO2i/Tipping?node-id=107-50128" }],
+      "goal": "U2", "criterion": "C2",
+      "observed": "A picked team is a green fill behind its name and percentage; no check, label or border; the row still shows 42% and a split bar.",
+      "evidenceTag": "O",
+      "whyItMatters": "DESIGN.md forbids colour-only state. Green behind 'Adelaide Crows 42%' reads as a result or probability, not a pick.",
+      "recommendation": "Add a check or 'Your tip' label, remove the percentage from the pick row until lockout, and reuse the results badge vocabulary.",
+      "confidence": "high", "owner": "design", "status": "open"
+    },
+    {
+      "id": "F11", "type": "clarity", "severity": "high",
+      "title": "Submit is below the fold and does not say what it submits",
+      "screens": [{ "name": "Tip / 02 tipping open", "nodeId": "336:30828", "url": "https://www.figma.com/design/6QIQq5aKopko0N8xl9DO2i/Tipping?node-id=336-30828" }],
+      "goal": "U1", "criterion": "C1",
+      "observed": "Submit starts at y=2125 in a 2293px frame after eight fixture cards and the byes block; 812px variants are crops of the same component, so no pinned bar is drawn.",
+      "evidenceTag": "O",
+      "whyItMatters": "The brief's first success criterion is a full round in under 60 seconds; the action is roughly three screens away.",
+      "recommendation": "Pin a bottom bar reading 'Submit 5 of 8' above the tab bar.",
+      "confidence": "high", "owner": "design", "status": "open"
+    },
+    {
+      "id": "F12", "type": "missing_state", "severity": "high",
+      "title": "No submitting, failure, retry or duplicate-tap state",
+      "screens": [{ "name": "Tip / 07 submit", "nodeId": "107:50129", "url": "https://www.figma.com/design/6QIQq5aKopko0N8xl9DO2i/Tipping?node-id=107-50129" }],
+      "goal": "U1", "criterion": "C11",
+      "observed": "The submit frame is pixel-identical to the partial frame; the only save feedback in the file is a 'Tips saved' bar on the live frame.",
+      "evidenceTag": "O",
+      "whyItMatters": "Brief section 6 requires saving progress, a preserved-picks retry, and a single recorded submission.",
+      "recommendation": "Design submitting, inline failure with retry and picks intact, and success with round and count.",
+      "confidence": "high", "owner": "design", "status": "open"
+    },
+    {
+      "id": "F13", "type": "missing_state", "severity": "high",
+      "title": "Game Center has no injuries list and no data states",
+      "screens": [{ "name": "Tip / 04 game center", "nodeId": "336:63070", "url": "https://www.figma.com/design/6QIQq5aKopko0N8xl9DO2i/Tipping?node-id=336-63070" }],
+      "goal": "P5", "criterion": "C7",
+      "observed": "Sections are Position, Win-loss-draw, Favourite, Last 5, Head to head and Changes; Changes lists six names with in/out arrows, no status, team or as-at date. No loading, partial, error or bye/void variant.",
+      "evidenceTag": "O",
+      "whyItMatters": "Brief section 6 lists five GC states and requires name, team and status per player, with 'None listed' distinct from a load failure; an unavailable source must never block the tip.",
+      "recommendation": "Rename to Injuries and changes with status and team per player, add as-at, and design loading, none, partial and unavailable variants.",
+      "confidence": "high", "owner": "design", "status": "open"
+    },
+    {
+      "id": "F14", "type": "missing_state", "severity": "high",
+      "title": "No void, postponed, abandoned or locked-without-tip state",
+      "screens": [
+        { "name": "Tip / 09 live match", "nodeId": "428:46233", "url": "https://www.figma.com/design/6QIQq5aKopko0N8xl9DO2i/Tipping?node-id=428-46233" },
+        { "name": "Tip / 10 results", "nodeId": "107:50130", "url": "https://www.figma.com/design/6QIQq5aKopko0N8xl9DO2i/Tipping?node-id=107-50130" }
+      ],
+      "goal": "U6", "criterion": "C13",
+      "observed": "No void, postponed or abandoned copy exists on the page; the only exception state is Game delayed. A fixture that locked without a tip is unlabelled.",
+      "evidenceTag": "O",
+      "whyItMatters": "These are named states in brief section 6 and AGENTS.md requires a defined rule for each before shipping.",
+      "recommendation": "Add 'Locked - no tip recorded' to the row and a void/postponed row with reason and 'scores nobody', reusing the live status pattern.",
+      "confidence": "high", "owner": "design", "status": "open"
+    },
+    {
+      "id": "F15", "type": "flow_break", "severity": "high",
+      "title": "No prototype wiring and duplicate screen names",
+      "screens": [{ "name": "03 Mobile", "nodeId": "2:4", "url": "https://www.figma.com/design/6QIQq5aKopko0N8xl9DO2i/Tipping?node-id=2-4" }],
+      "goal": "P1", "criterion": "C9",
+      "observed": "0 flow starting points; 257 reactions across 9 destinations, none leaving its own screen; two frames named 'Tip / 02 tipping open'; two named '3. Round 1 standings'.",
+      "evidenceTag": "O",
+      "whyItMatters": "Return-from-GC, blocked switch and confirmation transitions cannot be tested or demoed, and duplicate names make the file ambiguous to build from.",
+      "recommendation": "Wire the five transitions, delete duplicates, rename to the brief's [flow] / [order] [view] / [state] convention.",
+      "confidence": "high", "owner": "design", "status": "open"
+    },
+    {
+      "id": "F16", "type": "missing_message", "severity": "high",
+      "title": "Pre-season matchup cards contain no teams",
+      "screens": [
+        { "name": "1. Before the season starts", "nodeId": "512:45647", "url": "https://www.figma.com/design/6QIQq5aKopko0N8xl9DO2i/Tipping?node-id=512-45647" },
+        { "name": "2. NRL before the season starts", "nodeId": "512:55415", "url": "https://www.figma.com/design/6QIQq5aKopko0N8xl9DO2i/Tipping?node-id=512-55415" }
+      ],
+      "goal": "U1", "criterion": "C2",
+      "observed": "A Season opener card with date, venue and VS, with no team names or crests on either side.",
+      "evidenceTag": "O",
+      "whyItMatters": "The one thing a pre-season screen must carry is who is playing; the reminder CTA is good but the fixture identity is missing.",
+      "recommendation": "Populate the opener fixture, or show a date-only 'Season starts 14 Mar' if the fixture is unknown.",
+      "confidence": "high", "owner": "design", "status": "open"
+    },
+    {
+      "id": "F17", "type": "content", "severity": "high",
+      "title": "Explainer teaches the wrong margin rule",
+      "screens": [{ "name": "Tip / 02 tipping open (How to tip)", "nodeId": "495:24829", "url": "https://www.figma.com/design/6QIQq5aKopko0N8xl9DO2i/Tipping?node-id=495-24829" }],
+      "goal": "U4", "criterion": "C4",
+      "observed": "'For first and last matches per round, you'll also need to enter the winning margin (how many points or goals your chosen team will win by). Lock you tips in by submitting them.'",
+      "evidenceTag": "O",
+      "whyItMatters": "It states the rule incorrectly, mixes points and goals for a points-based field, and contains a typo; it is the source of the F03 mistake.",
+      "recommendation": "'In the first and last rounds, pick the winning margin in points too. It only breaks ties.', and fix 'Lock you tips'.",
+      "confidence": "high", "owner": "content", "status": "open"
+    },
+    {
+      "id": "F18", "type": "consistency", "severity": "medium",
+      "title": "Full club names instead of mandated short codes",
+      "screens": [{ "name": "Tip / 02 tipping open", "nodeId": "336:30828", "url": "https://www.figma.com/design/6QIQq5aKopko0N8xl9DO2i/Tipping?node-id=336-30828" }],
+      "goal": "P1", "criterion": "C14",
+      "observed": "Fixtures show 'Adelaide / Crows', 'Brisbane / Lions', 'West Coast / Eagles' rather than ADEL, BL, WCE.",
+      "evidenceTag": "O",
+      "whyItMatters": "Brief section 8 defines the mapping and says not to substitute full names in the tipping UI; it also makes two-line names inconsistent in length.",
+      "recommendation": "Use the section 8 codes in fixture labels, picks, byes and result summaries.",
+      "confidence": "high", "owner": "design", "status": "open"
+    },
+    {
+      "id": "F19", "type": "consistency", "severity": "medium",
+      "title": "All-caps headings against sentence case",
+      "screens": [
+        { "name": "Tip / 02 tipping open", "nodeId": "336:30828", "url": "https://www.figma.com/design/6QIQq5aKopko0N8xl9DO2i/Tipping?node-id=336-30828" },
+        { "name": "Tip / 01 Index / AFL", "nodeId": "502:25185", "url": "https://www.figma.com/design/6QIQq5aKopko0N8xl9DO2i/Tipping?node-id=502-25185" }
+      ],
+      "goal": "P1", "criterion": "C15",
+      "observed": "'YOUR TIPS', 'TIPPING', 'TIPS SUBMITTED!' render in caps while the text layers are lowercase.",
+      "evidenceTag": "O",
+      "whyItMatters": "Brand rules require sentence case for labels and headings; the same tab is called Tipping and Your tips on different screens.",
+      "recommendation": "Remove the caps transform and settle one screen title.",
+      "confidence": "high", "owner": "content", "status": "open"
+    },
+    {
+      "id": "F20", "type": "content", "severity": "medium",
+      "title": "Byes are not identified",
+      "screens": [
+        { "name": "Tip / 02 tipping open", "nodeId": "336:30828", "url": "https://www.figma.com/design/6QIQq5aKopko0N8xl9DO2i/Tipping?node-id=336-30828" },
+        { "name": "12. Viewing Round 14", "nodeId": "530:25959", "url": "https://www.figma.com/design/6QIQq5aKopko0N8xl9DO2i/Tipping?node-id=530-25959" }
+      ],
+      "goal": "U6", "criterion": "C12",
+      "observed": "The Byes block shows two club crests and no names; the round-14 preview shows a one-team row labelled Bye under the Favourite heading.",
+      "evidenceTag": "O",
+      "whyItMatters": "Brief section 6 requires the team to be identified and the bye labelled explicitly, and absence must not read as a missing fixture.",
+      "recommendation": "Name the team on each bye row and do not place a bye under a fixture heading.",
+      "confidence": "high", "owner": "design", "status": "open"
+    },
+    {
+      "id": "F21", "type": "content", "severity": "medium",
+      "title": "Score and margin copy do not reconcile",
+      "screens": [{ "name": "Tip / 10 results", "nodeId": "107:50130", "url": "https://www.figma.com/design/6QIQq5aKopko0N8xl9DO2i/Tipping?node-id=107-50130" }],
+      "goal": "U6", "criterion": "C2",
+      "observed": "Adelaide shows 14.10 (96) although 14.10 is 94; the card says 'ADEL won by 32 points' while the displayed totals differ by 27 and the true scores by 25; the row also says 'Difference 20'.",
+      "evidenceTag": "O",
+      "whyItMatters": "A results screen that cannot reconcile its own arithmetic loses trust in the one place points matter, and designers and engineers will copy the wrong formula.",
+      "recommendation": "Regenerate sample scores from goals/behinds and derive margin and difference from the same values.",
+      "confidence": "high", "owner": "content", "status": "open"
+    },
+    {
+      "id": "F22", "type": "clarity", "severity": "medium",
+      "title": "Ladder means two different things",
+      "screens": [
+        { "name": "Tip / 04 standings", "nodeId": "336:50505", "url": "https://www.figma.com/design/6QIQq5aKopko0N8xl9DO2i/Tipping?node-id=336-50505" },
+        { "name": "Tip / 04 game center", "nodeId": "336:63070", "url": "https://www.figma.com/design/6QIQq5aKopko0N8xl9DO2i/Tipping?node-id=336-63070" }
+      ],
+      "goal": "U7", "criterion": "C7",
+      "observed": "The Tipping screen's Ladder button opens the AFL league ladder (Pos, Club, Played, Pts, %); Game Center shows Position without naming the ladder.",
+      "evidenceTag": "O",
+      "whyItMatters": "In this product Ladder is the comp's word; a player looking for their comp standing lands on a league table.",
+      "recommendation": "Label the league ladder explicitly and decide which ladder Game Center's Position refers to.",
+      "confidence": "high", "owner": "product", "status": "open"
+    },
+    {
+      "id": "F23", "type": "content", "severity": "medium",
+      "title": "Live period labels are inconsistent and code-inappropriate",
+      "screens": [{ "name": "Tip / 09 live match", "nodeId": "428:46233", "url": "https://www.figma.com/design/6QIQq5aKopko0N8xl9DO2i/Tipping?node-id=428-46233" }],
+      "goal": "U2", "criterion": "C2",
+      "observed": "'Live - Q3 12:34', 'Live - 3Q 13:44' and 'Live - EXTRA TIME 2:41' across fixtures.",
+      "evidenceTag": "O",
+      "whyItMatters": "AFL and NRL use different period vocabulary and extra time is not a regular-season concept; the same state is formatted three ways.",
+      "recommendation": "Define one live label per code (quarter for AFL, half for NRL) and a finals-only extra-time case.",
+      "confidence": "high", "owner": "content", "status": "open"
+    },
+    {
+      "id": "F24", "type": "missing_state", "severity": "medium",
+      "title": "Loading screen has no loading structure",
+      "screens": [{ "name": "1. Loading NRL", "nodeId": "286:15060", "url": "https://www.figma.com/design/6QIQq5aKopko0N8xl9DO2i/Tipping?node-id=286-15060" }],
+      "goal": "U1", "criterion": "C9",
+      "observed": "The frame shows header, an empty Season opener card, and no skeleton, spinner or retained content.",
+      "evidenceTag": "O",
+      "whyItMatters": "Brief section 6 asks for fixture-list loading structure and to avoid a lone indefinite spinner; this is neither, and it drops the code context.",
+      "recommendation": "Show skeleton fixture rows with the code toggle and round context retained.",
+      "confidence": "high", "owner": "design", "status": "open"
+    },
+    {
+      "id": "F25", "type": "content", "severity": "medium",
+      "title": "Date and time format does not follow the brief",
+      "screens": [
+        { "name": "Tip / 02 tipping open", "nodeId": "336:30828", "url": "https://www.figma.com/design/6QIQq5aKopko0N8xl9DO2i/Tipping?node-id=336-30828" },
+        { "name": "1. Before the season starts", "nodeId": "512:45647", "url": "https://www.figma.com/design/6QIQq5aKopko0N8xl9DO2i/Tipping?node-id=512-45647" }
+      ],
+      "goal": "P1", "criterion": "C15",
+      "observed": "'Thursday 14th Nov', 'Thu 7:30 pm', 'Thu 12 Mar, 7:30 pm'; no year and no AEST/AEDT marker anywhere.",
+      "evidenceTag": "O",
+      "whyItMatters": "Brief section 8 requires 14 Nov 2026 and Sydney time, and lockout timing is the highest-severity bug class in the product.",
+      "recommendation": "Use the brief's date format and label times AEST/AEDT (or state once per screen).",
+      "confidence": "high", "owner": "content", "status": "open"
+    },
+    {
+      "id": "F26", "type": "inconsistency", "severity": "medium",
+      "title": "Bottom navigation changes between states",
+      "screens": [
+        { "name": "1. Before the season starts", "nodeId": "512:45647", "url": "https://www.figma.com/design/6QIQq5aKopko0N8xl9DO2i/Tipping?node-id=512-45647" },
+        { "name": "4. After the grand final", "nodeId": "512:40274", "url": "https://www.figma.com/design/6QIQq5aKopko0N8xl9DO2i/Tipping?node-id=512-40274" }
+      ],
+      "goal": "P1", "criterion": "C15",
+      "observed": "Pre-season, season-finished and loading frames show four tabs (Home, Games, The Hub, Rewards); round and results frames show five including Tipping.",
+      "evidenceTag": "O",
+      "whyItMatters": "A tab that disappears breaks orientation and looks like a different app; it is also unclear which variant is current.",
+      "recommendation": "Keep one tab set across every state, with Tipping selected.",
+      "confidence": "high", "owner": "design", "status": "open"
+    },
+    {
+      "id": "F27", "type": "clarity", "severity": "medium",
+      "title": "Round selector uses two unlabelled dots",
+      "screens": [
+        { "name": "Tip / 10 results", "nodeId": "107:50130", "url": "https://www.figma.com/design/6QIQq5aKopko0N8xl9DO2i/Tipping?node-id=107-50130" },
+        { "name": "11. Tipping Home Screen (Round 13)", "nodeId": "530:22322", "url": "https://www.figma.com/design/6QIQq5aKopko0N8xl9DO2i/Tipping?node-id=530-22322" }
+      ],
+      "goal": "U2", "criterion": "C2",
+      "observed": "A blue dot under the selected round and a green dot under a second round, with no legend.",
+      "evidenceTag": "O",
+      "whyItMatters": "The brief requires the current round to be clear; two markers without labels make 'where am I' and 'where is now' ambiguous.",
+      "recommendation": "One marker for the viewed round and a labelled cue (e.g. 'Now') for the current one, or drop the second dot.",
+      "confidence": "high", "owner": "design", "status": "open"
+    },
+    {
+      "id": "F28", "type": "unclear", "severity": "medium",
+      "title": "Two competing versions of the home and round screens",
+      "screens": [
+        { "name": "Tip / 01 Index / AFL", "nodeId": "502:25185", "url": "https://www.figma.com/design/6QIQq5aKopko0N8xl9DO2i/Tipping?node-id=502-25185" },
+        { "name": "11. Tipping Home Screen (Round 13)", "nodeId": "530:22322", "url": "https://www.figma.com/design/6QIQq5aKopko0N8xl9DO2i/Tipping?node-id=530-22322" },
+        { "name": "12. Viewing Round 14", "nodeId": "530:25959", "url": "https://www.figma.com/design/6QIQq5aKopko0N8xl9DO2i/Tipping?node-id=530-25959" }
+      ],
+      "goal": "P1", "criterion": "C2",
+      "observed": "01/02 and 11/12 present the same screens with different data treatments (Last 5/Fav vs Score/Tip); 11 and 12 are clipped by the bottom nav.",
+      "evidenceTag": "O",
+      "whyItMatters": "Two answers to the same screen double the build surface and make reviews and handoff unreliable.",
+      "recommendation": "Nominate one canonical pair and archive the other.",
+      "confidence": "high", "owner": "design", "status": "open"
+    },
+    {
+      "id": "F29", "type": "unclear", "severity": "medium",
+      "title": "Comps list sits inside the Tipping tab",
+      "screens": [{ "name": "Tip / 01 Index / AFL", "nodeId": "502:25185", "url": "https://www.figma.com/design/6QIQq5aKopko0N8xl9DO2i/Tipping?node-id=502-25185" }],
+      "goal": "P1", "criterion": "C5",
+      "observed": "The Tipping home carries the invite banner, private and public My Comps cards, Find a competition and Create a competition.",
+      "evidenceTag": "O",
+      "whyItMatters": "AGENTS.md gives My Comps its own screen; duplicating it inside Tipping competes with the weekly task and splits the navigation model.",
+      "recommendation": "Confirm ownership; if My Comps owns it, reduce this to a single link.",
+      "confidence": "medium", "owner": "product", "status": "open"
+    },
+    {
+      "id": "F30", "type": "inconsistency", "severity": "medium",
+      "title": "Type and token drift in the same frame",
+      "screens": [{ "name": "Tip / 02 tipping open", "nodeId": "336:30828", "url": "https://www.figma.com/design/6QIQq5aKopko0N8xl9DO2i/Tipping?node-id=336-30828" }],
+      "goal": "P1", "criterion": "C16",
+      "observed": "30 raw solid fills, 87/117 text nodes styled, two type families in use (mobile/* and HeroUI Body/*), 215/287 frames auto-layout.",
+      "evidenceTag": "O",
+      "whyItMatters": "Brief section 9 asks for library styles and Auto Layout throughout; mixed systems drift further with every new state.",
+      "recommendation": "Finish the type/token migration and convert the remaining 72 frames to Auto Layout.",
+      "confidence": "high", "owner": "design", "status": "open"
+    },
+    {
+      "id": "F31", "type": "a11y", "severity": "medium",
+      "title": "Supporting text is 9 to 10px",
+      "screens": [
+        { "name": "Tip / 02 tipping open", "nodeId": "336:30828", "url": "https://www.figma.com/design/6QIQq5aKopko0N8xl9DO2i/Tipping?node-id=336-30828" },
+        { "name": "Tip / 04 game center", "nodeId": "336:63070", "url": "https://www.figma.com/design/6QIQq5aKopko0N8xl9DO2i/Tipping?node-id=336-63070" }
+      ],
+      "goal": "U1", "criterion": "C15",
+      "observed": "Venue, kickoff, city lines and 'GAME CENTER' are 9-10px; team names 12px.",
+      "evidenceTag": "O",
+      "whyItMatters": "The brief designs for a player glancing at a phone; 9-10px is below practical legibility and below any body-copy floor.",
+      "recommendation": "Raise supporting text to at least 12px and increase the Game Center tap target beyond its 12px label.",
+      "confidence": "high", "owner": "design", "status": "open"
+    },
+    {
+      "id": "F32", "type": "clarity", "severity": "medium",
+      "title": "Tips saved removes the save affordance",
+      "screens": [{ "name": "Tip / 09 live match", "nodeId": "428:46233", "url": "https://www.figma.com/design/6QIQq5aKopko0N8xl9DO2i/Tipping?node-id=428-46233" }],
+      "goal": "U1", "criterion": "C11",
+      "observed": "The bottom action becomes a static '✓ Tips saved' bar; no submit or update action remains on the screen.",
+      "evidenceTag": "O",
+      "whyItMatters": "If any fixture is still open, an edit needs a save path; a permanent status bar also implies the save is still in progress.",
+      "recommendation": "Show the saved state transiently and keep Submit/Update available while any fixture is open.",
+      "confidence": "high", "owner": "design", "status": "open"
+    },
+    {
+      "id": "F33", "type": "clarity", "severity": "polish",
+      "title": "Game Center entry looks like an external link",
+      "screens": [{ "name": "Tip / 02 tipping open", "nodeId": "336:30828", "url": "https://www.figma.com/design/6QIQq5aKopko0N8xl9DO2i/Tipping?node-id=336-30828" }],
+      "goal": "U7", "criterion": "C7",
+      "observed": "'GAME CENTER' in caps with a Lucide external-link icon on every fixture.",
+      "evidenceTag": "O",
+      "whyItMatters": "It opens an in-app sheet; the external-link metaphor suggests leaving the app and adds a second visual system to the row.",
+      "recommendation": "Use an information or chevron icon and sentence case.",
+      "confidence": "high", "owner": "design", "status": "open"
+    },
+    {
+      "id": "F34", "type": "consistency", "severity": "polish",
+      "title": "Number formatting varies",
+      "screens": [
+        { "name": "Tip / 01 Index / AFL", "nodeId": "502:25185", "url": "https://www.figma.com/design/6QIQq5aKopko0N8xl9DO2i/Tipping?node-id=502-25185" },
+        { "name": "12. Viewing Round 14", "nodeId": "530:25959", "url": "https://www.figma.com/design/6QIQq5aKopko0N8xl9DO2i/Tipping?node-id=530-25959" }
+      ],
+      "goal": "P1", "criterion": "C15",
+      "observed": "2,725 uses a comma; 57684/61K and 247/865 do not; 1/52 and 2/6 use rank fractions.",
+      "evidenceTag": "O",
+      "whyItMatters": "Inconsistent numeric formatting reads as unfinished in a stats product.",
+      "recommendation": "One number format for balances and ranks.",
+      "confidence": "high", "owner": "content", "status": "open"
+    },
+    {
+      "id": "F35", "type": "a11y", "severity": "polish",
+      "title": "Required margin is marked by a red asterisk only",
+      "screens": [{ "name": "Tip / 02 tipping open", "nodeId": "336:30828", "url": "https://www.figma.com/design/6QIQq5aKopko0N8xl9DO2i/Tipping?node-id=336-30828" }],
+      "goal": "U4", "criterion": "C4",
+      "observed": "'By what margin *' with the asterisk in red; no helper text or 'Required' label.",
+      "evidenceTag": "O",
+      "whyItMatters": "Required state conveyed by colour alone; the label also does not name the team whose margin it is.",
+      "recommendation": "Add 'Required' text and name the team in the label.",
+      "confidence": "high", "owner": "design", "status": "open"
+    },
+    {
+      "id": "F36", "type": "content", "severity": "polish",
+      "title": "Player name typo in Game Center",
+      "screens": [{ "name": "Tip / 04 game center", "nodeId": "336:63070", "url": "https://www.figma.com/design/6QIQq5aKopko0N8xl9DO2i/Tipping?node-id=336-63070" }],
+      "goal": "P5", "criterion": "C7",
+      "observed": "'Lachlie Neale'.",
+      "evidenceTag": "O",
+      "whyItMatters": "Wrong names in a football product undermine credibility with the audience it is for.",
+      "recommendation": "Lachie Neale; check every player name against the data source.",
+      "confidence": "high", "owner": "content", "status": "open"
+    }
+  ],
+  "openQuestions": [
+    { "id": "Q1", "question": "Which home/round pair is canonical: Tip / 01 + 02, or 11 + 12?", "changesReview": "Inventory, F16/F28, and whether the bye row and Score/Tip treatment are in scope." },
+    { "id": "Q2", "question": "Is drawn-match scoring decided, and does a tipped draw score a point?", "changesReview": "F07 and the results screen state set; the ladder explanation." },
+    { "id": "Q3", "question": "Is auto tip a player preference or the captain's per-comp rule?", "changesReview": "F06; if the captain owns it, the toggle and sheet leave tipping entirely and AGENTS.md may need amending." },
+    { "id": "Q4", "question": "Which ladder do Ladder and Game Center Position refer to: league or comp?", "changesReview": "F22 and two labels; possibly the Game Center information model." },
+    { "id": "Q5", "question": "Was showing comp percentages before lockout a deliberate product change?", "changesReview": "F02; if deliberate, the brief and AGENTS.md need updating and compliance should review it." },
+    { "id": "Q6", "question": "Is web in this milestone?", "changesReview": "C6 and F08; either the web set is designed or the brief is corrected." },
+    { "id": "Q7", "question": "Does the Tipping tab own the comps list, or does My Comps?", "changesReview": "F29 and the Tipping home composition." }
+  ]
+}
