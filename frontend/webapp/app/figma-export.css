@@ -1,0 +1,195 @@
+/* Collection name: 02_Theme (HeroUI) */
+/* Mode: Light */
+:root,
+.light,
+.default,
+[data-theme="light"],
+[data-theme="default"] {
+  --accent-foreground: var(--colors-snow);
+  --background: #f5f5f5;
+  --background-inverse: #18181b;
+  --disabled-opacity: 50;
+  --border-width: 1;
+  --foreground: var(--colors-eclipse);
+  --foreground-muted: var(--colors-zinc-500);
+  --surface: #ffffff;
+  --backdrop: rgba(0, 0, 0, 0.5);
+  --surface-secondary: #efeff0;
+  --surface-tertiary: #eaeaeb;
+  --separator: #e4e4e7;
+  --accent: #0485f7;
+  --accent-hover: #3592f9;
+  --accent-soft: rgba(4, 133, 247, 0.15);
+  --accent-soft-foreground: #1d63ae;
+  --accent-soft-hover: rgba(4, 133, 247, 0.2);
+  --border: #dedee0;
+  --default-foreground: var(--colors-eclipse);
+  --default-hover: #e1e1e2;
+  --default: #ebebec;
+  --success-hover: #21b55d;
+  --success: #17c964;
+  --success-foreground: var(--colors-eclipse);
+  --warning-foreground: var(--colors-eclipse);
+  --warning-hover: #dc952a;
+  --warning: #f5a524;
+  --danger-foreground: var(--colors-snow);
+  --danger-hover: #ff5551;
+  --danger: #ff383c;
+  --focus-ring: var(--accent);
+  --background-secondary: #ebebeb;
+  --background-tertiary: #e1e1e1;
+  --shadow-inner: rgba(0, 0, 0, 0.3);
+  --surface-transparent: rgba(255, 255, 255, 0);
+  --shadow-scroll: var(--background);
+  --shadow-scroll-blur: rgba(245, 245, 245, 0.7);
+  --foreground-link: var(--foreground);
+  --segment: #ffffff;
+  --blur: 0;
+  --depth: 0;
+  --foreground-segment: var(--colors-eclipse);
+  --ring-offset-width: 2;
+  --ring-focus-width: 4;
+  --field-radius: 12;
+  --field-border-width: 1;
+  --field-placeholder: var(--foreground-muted);
+  --field-background: #ffffff;
+  --field-background-hover: rgba(249, 249, 249, 0.92);
+  --field-background-focus: #ffffff;
+  --field-foreground: var(--foreground);
+  --field-border: rgba(222, 222, 224, 0);
+  --border-width-control: 0;
+  --field-border-hover: rgba(193, 193, 193, 0);
+  --field-shadow: rgba(0, 0, 0, 0.04);
+  --success-soft: rgba(23, 201, 100, 0.15);
+  --success-soft-hover: rgba(23, 201, 100, 0.2);
+  --success-soft-foreground: #2b7744;
+  --warning-soft: rgba(245, 165, 36, 0.15);
+  --warning-soft-hover: rgba(220, 149, 42, 0.2);
+  --warning-soft-foreground: #855f2c;
+  --danger-soft: rgba(255, 56, 60, 0.15);
+  --danger-soft-hover: rgba(255, 85, 81, 0.2);
+  --danger-soft-foreground: #a43532;
+  --overlay: #ffffff;
+  --foreground-overlay: #18181b;
+  --field-shadow-2: rgba(0, 0, 0, 0.06);
+  --shadow-scroll-on-surface: var(--surface);
+  --shadow-scroll-blur-on-surface: rgba(255, 255, 255, 0.7);
+  --separator-secondary: #d7d7d7;
+  --overlay-shadow: rgba(0, 0, 0, 0);
+  --separator-tertiary: #cdcdce;
+  --surface-foreground: var(--foreground);
+  --surface-secondary-foreground: var(--foreground);
+  --surface-tertiary-foreground: var(--foreground);
+  --chart-1: #0038a5;
+  --chart-2: #005fce;
+  --chart-3: #0485f7;
+  --chart-4: #42acff;
+  --chart-5: #6cd4ff;
+  --default-soft: rgba(235, 235, 236, 0.5);
+  --default-soft-hover: rgba(235, 235, 236, 0.6);
+  --default-soft-foreground: var(--default-foreground);
+}
+
+/* Collection name: 02_Theme (HeroUI) */
+/* Mode: Dark */
+.dark,
+[data-theme="dark"] {
+  color-scheme: dark;
+  --accent-foreground: #00173b;
+  --background: #000e22;
+  --background-inverse: #fcfcfc;
+  --disabled-opacity: 50;
+  --border-width: 1;
+  --foreground: var(--colors-snow);
+  --foreground-muted: var(--colors-slate-400);
+  --surface: #00173b;
+  --backdrop: rgba(0, 0, 0, 0.5);
+  --surface-secondary: #062249;
+  --surface-tertiary: #24436f;
+  --separator: #31445f;
+  --accent: #00d9a5;
+  --accent-hover: #00a191;
+  --accent-soft: rgba(0, 217, 165, 0.12);
+  --accent-soft-foreground: #00d9a5;
+  --accent-soft-hover: rgba(0, 217, 165, 0.16);
+  --border: #31445f;
+  --default-foreground: #00d9a5;
+  --default-hover: #1b3865;
+  --default: #1b3865;
+  --success-hover: #21b55d;
+  --success: #17c964;
+  --success-foreground: var(--colors-eclipse);
+  --warning-foreground: var(--colors-eclipse);
+  --warning-hover: #dea54c;
+  --warning: #f7b750;
+  --danger-foreground: var(--colors-snow);
+  --danger-hover: #e15451;
+  --danger: #db3b3e;
+  --focus-ring: var(--accent);
+  --background-secondary: #0c0c0e;
+  --background-tertiary: #131316;
+  --shadow-inner: rgba(255, 255, 255, 0.3);
+  --surface-transparent: rgba(0, 0, 0, 0);
+  --shadow-scroll: var(--background);
+  --shadow-scroll-blur: rgba(6, 6, 7, 0.7);
+  --foreground-link: var(--foreground);
+  --segment: #00173b;
+  --blur: 0;
+  --depth: 0;
+  --foreground-segment: var(--colors-snow);
+  --ring-offset-width: 2;
+  --ring-focus-width: 4;
+  --field-radius: 12;
+  --field-border-width: 1;
+  --field-placeholder: var(--foreground-muted);
+  --field-background: #062249;
+  --field-background-hover: rgba(28, 28, 31, 0.92);
+  --field-background-focus: var(--background);
+  --field-foreground: var(--foreground);
+  --field-border: rgba(40, 40, 44, 0);
+  --border-width-control: 0;
+  --field-border-hover: rgba(70, 70, 70, 0);
+  --field-shadow: rgba(255, 255, 255, 0);
+  --success-soft: rgba(23, 201, 100, 0.12);
+  --success-soft-hover: rgba(23, 201, 100, 0.16);
+  --success-soft-foreground: #74d88f;
+  --warning-soft: rgba(247, 183, 80, 0.12);
+  --warning-soft-hover: rgba(222, 165, 76, 0.16);
+  --warning-soft-foreground: #f9cb87;
+  --danger-soft: rgba(219, 59, 62, 0.15);
+  --danger-soft-hover: rgba(225, 84, 81, 0.2);
+  --danger-soft-foreground: #eb7872;
+  --overlay: #00173b;
+  --foreground-overlay: #fcfcfc;
+  --field-shadow-2: rgba(255, 255, 255, 0);
+  --shadow-scroll-on-surface: var(--surface);
+  --shadow-scroll-blur-on-surface: rgba(24, 24, 27, 0.7);
+  --separator-secondary: #94a3b8;
+  --overlay-shadow: rgba(255, 255, 255, 0.3);
+  --separator-tertiary: #00d9a5;
+  --surface-foreground: var(--foreground);
+  --surface-secondary-foreground: var(--foreground);
+  --surface-tertiary-foreground: var(--foreground);
+  --chart-1: #0038a5;
+  --chart-2: #005fce;
+  --chart-3: #0485f7;
+  --chart-4: #42acff;
+  --chart-5: #6cd4ff;
+  --default-soft: rgba(39, 39, 42, 0.5);
+  --default-soft-hover: rgba(27, 56, 101, 0.6);
+  --default-soft-foreground: var(--default-foreground);
+}
+
+/* Collection name: 03_Typography */
+/* Mode: Mode 1 */
+.dark,
+[data-theme="dark"] {
+  color-scheme: dark;
+  --font-regular: Regular;
+  --font-medium: Medium;
+  --font-semi-bold: Semi Bold;
+  --font: Inter;
+  --font-bold: Bold;
+  --font-extra-bold: Extra Bold;
+  --letter-spacing: 0;
+}
