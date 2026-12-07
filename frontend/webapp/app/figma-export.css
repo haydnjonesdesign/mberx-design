@@ -143,10 +143,13 @@
   --field-border-width: 1;
   --field-placeholder: var(--foreground-muted);
   --field-background: #062249;
-  --field-background-hover: rgba(28, 28, 31, 0.92);
+  --field-background-hover: #062249;
   --field-background-focus: var(--background);
   --field-foreground: var(--foreground);
   --field-border: rgba(40, 40, 44, 0);
+  --field-hover: var(--field-background-hover);
+  --field-focus: var(--field-background-focus);
+  --field-border-focus: var(--accent);
   --border-width-control: 0;
   --field-border-hover: rgba(70, 70, 70, 0);
   --field-shadow: rgba(255, 255, 255, 0);
