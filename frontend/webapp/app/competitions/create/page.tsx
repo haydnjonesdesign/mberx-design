@@ -164,7 +164,7 @@ function DetailsPicker({
           </span>
         )}
       </Label>
-      <Select.Trigger className="h-9 min-h-9 rounded-xl bg-surface-secondary px-3 text-sm">
+      <Select.Trigger className="rounded-xl bg-surface-secondary px-3 text-sm">
         <Select.Value />
         <Select.Indicator />
       </Select.Trigger>
@@ -193,7 +193,7 @@ function DetailsToggle({
 }) {
   return (
     <Switch isSelected={checked} onChange={onChange} className="w-full">
-      <Switch.Content className="flex min-h-9 w-full items-center gap-4 py-1">
+      <Switch.Content className="flex w-full items-center gap-4 py-1">
         <Switch.Control>
           <Switch.Thumb />
         </Switch.Control>
@@ -408,8 +408,8 @@ export default function CreateCompetition() {
   const demoPin = "DEMO24";
 
   return (
-    <main className="min-h-screen overflow-x-clip bg-background-secondary text-foreground">
-      <div className="mx-auto w-full max-w-md px-6 pb-10 pt-6 bg-background">
+    <main className="min-h-screen overflow-x-clip bg-background-secondary text-foreground flex">
+      <div className="mx-auto min-h-full w-full max-w-md px-6 pb-28 pt-6 bg-background">
         <div>
           <AppHeader />
         </div>
@@ -437,9 +437,11 @@ export default function CreateCompetition() {
         ) : (
           <>
             <div className="pt-0">
-              <h1 className="text-sm font-bold tracking-widest text-foreground">
+              <h1 className="text-sm font-bold tracking-widest text-foreground m-0 p-0">
                 CREATE A COMPETITION
               </h1>
+            </div>
+            <div className="sticky top-0 z-20 bg-background pt-3">
               <p className="mt-2 text-sm text-muted">
                 Step{" "}
                 {visibleSteps.findIndex(
@@ -447,25 +449,25 @@ export default function CreateCompetition() {
                 ) + 1}{" "}
                 of {visibleSteps.length}
               </p>
+              <Tabs
+                aria-label="Competition setup steps"
+                className="-mx-4 mt-5 px-4 sm:-mx-6 sm:px-6"
+                selectedKey={currentStep.key}
+                variant="secondary"
+                onSelectionChange={(key) => go(key as StepKey)}
+              >
+                <Tabs.ListContainer>
+                  <Tabs.List>
+                    {visibleSteps.map((item) => (
+                      <Tabs.Tab id={item.key} key={item.key}>
+                        {item.label}
+                        <Tabs.Indicator />
+                      </Tabs.Tab>
+                    ))}
+                  </Tabs.List>
+                </Tabs.ListContainer>
+              </Tabs>
             </div>
-            <Tabs
-              aria-label="Competition setup steps"
-              className="sticky top-0 z-20 -mx-4 mt-5 bg-background px-4 sm:-mx-6 sm:px-6"
-              selectedKey={currentStep.key}
-              variant="secondary"
-              onSelectionChange={(key) => go(key as StepKey)}
-            >
-              <Tabs.ListContainer>
-                <Tabs.List>
-                  {visibleSteps.map((item) => (
-                    <Tabs.Tab id={item.key} key={item.key}>
-                      {item.label}
-                      <Tabs.Indicator />
-                    </Tabs.Tab>
-                  ))}
-                </Tabs.List>
-              </Tabs.ListContainer>
-            </Tabs>
 
             <section
               className={`min-w-0 ${currentStep.key === "members" || currentStep.key === "details" || currentStep.key === "welcome" || currentStep.key === "chat" || currentStep.key === "scoring" || currentStep.key === "prizes" ? "pt-4 pb-7" : "py-7"}`}
@@ -504,7 +506,7 @@ export default function CreateCompetition() {
                       <Input
                         maxLength={80}
                         placeholder="Enter a competition name"
-                        className="h-9 min-h-9 rounded-xl bg-surface-secondary px-3 text-sm"
+                        className="rounded-xl bg-surface-secondary px-3 text-sm"
                       />
                     </TextField>
                     <DetailsPicker
@@ -778,7 +780,7 @@ export default function CreateCompetition() {
                                   Joker round {i + 1}
                                 </Label>
                                 <Select.Trigger
-                                  className={`h-9 min-h-9 rounded-xl bg-surface-secondary px-3 text-sm ${round ? "pr-10" : ""}`}
+                                  className={`rounded-xl bg-surface-secondary px-3 text-sm ${round ? "pr-10" : ""}`}
                                 >
                                   <Select.Value />
                                 </Select.Trigger>
@@ -847,7 +849,7 @@ export default function CreateCompetition() {
                         </Label>
                         <Input
                           placeholder=""
-                          className="h-9 min-h-9 rounded-xl bg-surface-secondary px-3 text-sm"
+                          className="rounded-xl bg-surface-secondary px-3 text-sm"
                         />
                       </TextField>
                       <DetailsPicker
@@ -1025,7 +1027,7 @@ export default function CreateCompetition() {
                                   }
                                 }}
                                 placeholder="name@emailaddress.com"
-                                className="h-9 min-h-9 min-w-0 flex-1 rounded-xl"
+                                className="min-w-0 flex-1 rounded-xl"
                               />
                               {emailEntryOpen && emailInput.trim() && (
                                 <button
@@ -1157,41 +1159,43 @@ export default function CreateCompetition() {
                 {error}
               </p>
             )}
-            <footer
-              className={`sticky bottom-0 -mx-4 flex items-center justify-between bg-background px-4 py-4 sm:mx-0 sm:px-0 ${currentStep.key === "members" ? "gap-4" : "gap-3 border-t border-separator"}`}
-            >
-              <Button
-                variant="secondary"
-                className={
-                  currentStep.key === "members"
-                    ? "h-9 flex-1 rounded-full text-accent"
-                    : undefined
-                }
-                onPress={previous}
-                fullWidth
+            <footer className="fixed inset-x-0 bottom-0 z-30">
+              <div
+                className={`mx-auto flex w-full max-w-md items-center justify-between bg-background px-4 py-4 pb-[max(1rem,env(safe-area-inset-bottom))] sm:px-6 ${currentStep.key === "members" ? "gap-4" : "gap-3 border-t border-separator"}`}
               >
-                {prizeIndex !== null
-                  ? "Cancel"
-                  : visibleSteps.length === 1 ||
-                      currentStep.key === visibleSteps[0].key
+                <Button
+                  variant="secondary"
+                  className={
+                    currentStep.key === "members"
+                      ? "h-9 flex-1 rounded-full text-accent"
+                      : undefined
+                  }
+                  onPress={previous}
+                  fullWidth
+                >
+                  {prizeIndex !== null
                     ? "Cancel"
-                    : "Previous"}
-              </Button>
-              <Button
-                className={
-                  currentStep.key === "members"
-                    ? "h-9 flex-1 rounded-full bg-accent text-accent-foreground "
-                    : undefined
-                }
-                onPress={prizeIndex !== null ? savePrize : next}
-                fullWidth
-              >
-                {prizeIndex !== null
-                  ? "Save prize"
-                  : currentStep.key === "members"
-                    ? "Save"
-                    : "Continue"}
-              </Button>
+                    : visibleSteps.length === 1 ||
+                        currentStep.key === visibleSteps[0].key
+                      ? "Cancel"
+                      : "Previous"}
+                </Button>
+                <Button
+                  className={
+                    currentStep.key === "members"
+                      ? "h-9 flex-1 rounded-full bg-accent text-accent-foreground "
+                      : undefined
+                  }
+                  onPress={prizeIndex !== null ? savePrize : next}
+                  fullWidth
+                >
+                  {prizeIndex !== null
+                    ? "Save prize"
+                    : currentStep.key === "members"
+                      ? "Save"
+                      : "Continue"}
+                </Button>
+              </div>
             </footer>
           </>
         )}
