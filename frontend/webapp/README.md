@@ -3,6 +3,9 @@
 Frontend-only Next.js prototype, built as a static website. Form state and
 simulated actions run in the browser.
 
+Build, base path, deploy and UI decisions are recorded in
+[`../docs/webapp-decisions.md`](../docs/webapp-decisions.md).
+
 ## Development
 
 ```bash
