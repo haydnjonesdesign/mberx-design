@@ -4,7 +4,7 @@ import { useState } from "react";
 import Link from "next/link";
 import { Avatar, Button, Surface, Sheet } from "@heroui/react";
 import { AppHeader } from "../components/app-header";
-import { ChatBox } from "./chat-box";
+import { ChatBox } from "./components/ChatBox";
 import { CompIcon, compImage } from "./competition-assets";
 
 const pinnedMessages = [
