@@ -40,7 +40,7 @@ export const reactionPill =
 export function Reply({ message }: { message: MessageData }) {
   return (
     <>
-      <article className="relative flex items-start gap-2 text-xs">
+      <article className="relative flex items-start gap-2 text-sm">
         {message.name === "MberX" ? (
           <span className="relative size-8 shrink-0 rounded-full bg-background">
             <Image
@@ -58,9 +58,9 @@ export function Reply({ message }: { message: MessageData }) {
           </Avatar>
         )}
         <div
-          className={`min-w-0 flex-1 whitespace-pre-line rounded-xl border px-2 pt-1.5 pb-4 [overflow-wrap:anywhere] ${message.name === "MberX" ? "border-surface shadow-[0_0_6px_1px_var(--accent)]" : "border-border"}`}
+          className={`min-w-0 flex-1 whitespace-pre-line rounded-xl border px-2 pt-1.5 ${message.reactions ? "pb-4" : "pb-1.5"} [overflow-wrap:anywhere] ${message.name === "MberX" ? "border-surface shadow-[0_0_6px_1px_var(--accent)]" : "border-border"}`}
         >
-          <p className="mb-0.5 font-semibold" style={{ color: message.colour }}>
+          <p className="font-semibold" style={{ color: message.colour }}>
             {message.name}
           </p>
           <p>
@@ -68,12 +68,14 @@ export function Reply({ message }: { message: MessageData }) {
           </p>
         </div>
         <span className="shrink-0 text-xs text-muted">{message.time}</span>
-        <span
-          className={`${reactionPill} left-[60px]`}
-          aria-label={`Reactions: ${message.reactions}`}
-        >
-          <EmojiText text={message.reactions} />
-        </span>
+        {message.reactions && (
+          <span
+            className={`${reactionPill} left-[60px]`}
+            aria-label={`Reactions: ${message.reactions}`}
+          >
+            <EmojiText text={message.reactions} />
+          </span>
+        )}
       </article>
       {message.name === "Priya_S" && (
         <p className="pt-1.5 text-center text-xs text-muted">

@@ -28,7 +28,7 @@ const demoMessages = [
   },
   {
     name: "MberX",
-    text: "🎉🎉🎉 EllieAtTheG had a perfect round.\n8/8 tips with a margin of 2. Woot woot.",
+    text: "🎉🎉🎉 EllieAtTheG had a perfect round. 8/8 tips with a margin of 2. Woot woot.",
     time: "2h",
     reactions: "🔥",
     image: "imgMitchKHeroUiAvatar3",
