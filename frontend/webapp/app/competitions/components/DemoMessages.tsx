@@ -1,4 +1,4 @@
-import { Message } from "./Message";
+import { Reply } from "./Reply";
 
 // Static examples from the design, not live players, scoring or moderation.
 const demoMessages = [
@@ -56,7 +56,7 @@ export function DemoMessages() {
   return (
     <div className="flex flex-col gap-6 pb-4 pr-4 font-medium">
       {demoMessages.map((message) => (
-        <Message key={message.name} message={message} />
+        <Reply key={message.name} message={message} />
       ))}
     </div>
   );
