@@ -1,4 +1,10 @@
 /* Collection name: 02_Theme (HeroUI) */
+/* Palette primitives referenced by the exported theme variables below. */
+:root {
+  --colors-slate-400: #94a3b8;
+  --colors-zinc-500: #71717a;
+}
+
 /* Mode: Light */
 :root,
 .light,
@@ -12,6 +18,7 @@
   --border-width: 1;
   --foreground: var(--colors-eclipse);
   --foreground-muted: var(--colors-zinc-500);
+  --muted: var(--foreground-muted);
   --surface: #ffffff;
   --backdrop: rgba(0, 0, 0, 0.5);
   --surface-secondary: #efeff0;
@@ -102,6 +109,7 @@
   --border-width: 1;
   --foreground: var(--colors-snow);
   --foreground-muted: var(--colors-slate-400);
+  --muted: var(--foreground-muted);
   --surface: #00173b;
   --backdrop: rgba(0, 0, 0, 0.5);
   --surface-secondary: #062249;
