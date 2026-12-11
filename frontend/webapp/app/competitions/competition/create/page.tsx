@@ -17,7 +17,7 @@ import {
 import Image from "next/image";
 import { useRouter } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
-import { AppHeader } from "../../components/app-header";
+import { AppHeader } from "../../../components/AppHeader";
 import {
   Eye,
   EyeOff,
@@ -30,7 +30,9 @@ import {
   Send,
   Users,
   ChevronRight,
+  ArrowLeft,
 } from "lucide-react";
+import Link from "next/link";
 
 type StepKey =
   | "details"
@@ -408,11 +410,21 @@ export default function CreateCompetition() {
   const demoPin = "DEMO24";
 
   return (
-    <main className="min-h-screen overflow-x-clip bg-background-secondary text-foreground flex">
-      <div className="mx-auto min-h-full w-full max-w-md px-6 pb-28 pt-6 bg-background">
-        <div>
-          <AppHeader />
-        </div>
+    <main className="relative mx-auto min-h-dvh w-full max-w-sm overflow-hidden bg-background text-foreground">
+      <AppHeader
+        initials="JD"
+        left={
+          <Link
+            href="/competitions"
+            aria-label="Back to home"
+            className="grid size-9 place-items-center rounded-3xl bg-default"
+          >
+            <ArrowLeft className="text-accent" />
+          </Link>
+        }
+      />
+      <div className="mx-auto min-h-full w-full max-w-md px-6 pb-16 pt-6 bg-background">
+        <div></div>
 
         {complete ? (
           <section
@@ -1161,7 +1173,7 @@ export default function CreateCompetition() {
             )}
             <footer className="fixed inset-x-0 bottom-0 z-30">
               <div
-                className={`mx-auto flex w-full max-w-md items-center justify-between bg-background px-4 py-4 pb-[max(1rem,env(safe-area-inset-bottom))] sm:px-6 ${currentStep.key === "members" ? "gap-4" : "gap-3 border-t border-separator"}`}
+                className={`mx-auto flex w-full max-w-sm items-center justify-between bg-background px-4 py-4 pb-[max(1rem,env(safe-area-inset-bottom))] sm:px-6 ${currentStep.key === "members" ? "gap-4" : "gap-3 border-t border-separator"}`}
               >
                 <Button
                   variant="secondary"

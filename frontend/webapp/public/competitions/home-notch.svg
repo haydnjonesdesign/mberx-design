@@ -1,0 +1,9 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="160" height="30" viewBox="0 0 160 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Camera and speaker notch">
+<path d="M0 0H160V12C160 21.9411 151.941 30 142 30H18C8.05888 30 0 21.9411 0 12V0Z" fill="black"/>
+<rect id="Earpiece speaker" x="59" y="5" width="42" height="3" rx="1.5" fill="#262628"/>
+<circle id="Microphone" cx="49.5" cy="14.5" r="1.5" fill="#1A1A1C"/>
+<circle id="Front camera" cx="120" cy="14" r="4" fill="#11151D"/>
+<circle id="Camera lens" cx="120" cy="14" r="2" fill="#0F1D30"/>
+</g>
+</svg>

@@ -1,27 +1,29 @@
 import { Tabs } from "@heroui/react";
-import { CompIcon } from "../competition-assets";
+import { House, User, Gift } from "lucide-react";
+import type { ReactNode } from "react";
 
 type Section = {
   id: "home" | "members" | "prizes";
-  icon: string;
+  icon: ReactNode;
   label: string;
   href?: string;
 };
 
 const sections: Section[] = [
-  { id: "home", icon: "imgHouse", label: "Home", href: "/competitions" },
+  {
+    id: "home",
+    icon: <House className="size-4" />,
+    label: "Home",
+    href: "/competitions/competition",
+  },
   {
     id: "members",
-    icon: "imgUser",
+    icon: <User className="size-4" />,
     label: "Members",
-    href: "/competitions/members",
+    href: "/competitions/competition/members",
   },
-  { id: "prizes", icon: "imgGift", label: "Prizes" },
+  { id: "prizes", icon: <Gift className="size-4" />, label: "Prizes" },
 ];
-
-/** Muted icon tint for the tabs that are not current. */
-const iconTint =
-  "[&:not([data-selected=true])_img]:[filter:invert(70%)_sepia(13%)_saturate(468%)_hue-rotate(176deg)_brightness(91%)_contrast(87%)] [&[data-selected=true]_img]:invert";
 
 export function CompTabs({ selected }: { selected: Section["id"] }) {
   return (
@@ -36,9 +38,9 @@ export function CompTabs({ selected }: { selected: Section["id"] }) {
               key={id}
               id={id}
               href={href}
-              className={`h-full flex-1 gap-1.5 px-0 pb-1.5 ${iconTint}`}
+              className={`h-full flex-1 gap-1.5 px-0 pb-1.5`}
             >
-              <CompIcon name={icon} />
+              {icon}
               {label}
               <Tabs.Indicator />
             </Tabs.Tab>

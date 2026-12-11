@@ -3,7 +3,7 @@
 import { useEffect, useRef, useState } from "react";
 import { Button } from "@heroui/react";
 import { MessagesSquare, MessageCircle, Settings } from "lucide-react";
-import { BottomNavigation } from "../../components/BottomNavigation";
+import { BottomNavigation } from "../../../components/BottomNavigation";
 import { ChatComposer } from "./ChatComposer";
 import { DemoMessages } from "./DemoMessages";
 import { Message } from "./Message";
@@ -131,7 +131,7 @@ export function ChatBox() {
       ref={panelRef}
       aria-label="Competition chat"
       style={dragHeight === null ? undefined : { height: `${dragHeight}px` }}
-      className={`fixed bottom-0 left-1/2 ${isExpanded ? "z-40" : "z-20"} flex w-full max-w-sm -translate-x-1/2 flex-col overflow-hidden rounded-t-2xl bg-overlay px-6 text-foreground shadow-[inset_0_0_1px_var(--overlay-shadow)] ${isDragging ? "transition-none" : "transition-[height] duration-300 ease-out motion-reduce:transition-none"} ${isOpen ? "h-[calc(100dvh-50px)]" : "h-40"} ${isExpanded ? "pt-6 pb-6" : "pt-6 pb-24"}`}
+      className={`fixed bottom-0 left-1/2 ${isExpanded ? "z-40" : "z-20"} flex w-full max-w-sm -translate-x-1/2 flex-col overflow-hidden rounded-t-2xl bg-overlay px-6 text-foreground shadow-[inset_0_0_2px_var(--overlay-shadow)] ${isDragging ? "transition-none" : "transition-[height] duration-300 ease-out motion-reduce:transition-none"} ${isOpen ? "h-[calc(100dvh-50px)]" : "h-40"} ${isExpanded ? "pt-6 pb-6" : "pt-6 pb-24"}`}
     >
       <Button
         variant="ghost"
@@ -170,7 +170,7 @@ export function ChatBox() {
           onPress={() => changeOpen(true)}
           className="justify-start px-0 text-base font-semibold text-foreground"
         >
-          <MessageCircle />
+          <MessageCircle className="size-4" />
           Chat
         </Button>
         {!isExpanded ? (
@@ -179,7 +179,7 @@ export function ChatBox() {
             aria-label={`${3 + messages.length} messages`}
           >
             <span className="text-success">•</span>
-            <MessagesSquare />
+            <MessagesSquare className="size-4" />
             {3 + messages.length}
           </span>
         ) : (
