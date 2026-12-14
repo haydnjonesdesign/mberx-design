@@ -14,13 +14,13 @@ const sections: Section[] = [
     id: "home",
     icon: <House className="size-4" />,
     label: "Home",
-    href: "/competitions/competition",
+    href: "/mberx/competitions/competition",
   },
   {
     id: "members",
     icon: <User className="size-4" />,
     label: "Members",
-    href: "/competitions/competition/members",
+    href: "/mberx/competitions/competition/members",
   },
   { id: "prizes", icon: <Gift className="size-4" />, label: "Prizes" },
 ];

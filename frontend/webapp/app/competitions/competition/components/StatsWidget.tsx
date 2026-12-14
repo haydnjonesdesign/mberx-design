@@ -1,5 +1,6 @@
 import { Avatar, Surface } from "@heroui/react";
-import { CompIcon, compImage } from "../../competition-assets";
+import { Circle } from "lucide-react";
+import { compImage } from "../../competition-assets";
 
 function PlayerAvatar({ image, size = 24 }: { image: string; size?: number }) {
   return (
@@ -100,10 +101,11 @@ export function StatsWidget() {
                 alt="Most tipped correct team"
               />
             </Avatar>
-            <CompIcon
-              name="imgMostTipped.svg"
+            <Circle
               size={20}
-              className="absolute inset-0"
+              strokeWidth={0.5}
+              aria-hidden="true"
+              className="absolute inset-0 text-white"
             />
           </div>
         </div>
@@ -144,10 +146,11 @@ export function StatsWidget() {
                 alt="Most tipped incorrect team"
               />
             </Avatar>
-            <CompIcon
-              name="imgMostTipped.svg"
+            <Circle
               size={20}
-              className="absolute inset-0"
+              strokeWidth={0.5}
+              aria-hidden="true"
+              className="absolute inset-0 text-white"
             />
           </div>
         </div>

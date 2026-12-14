@@ -2,47 +2,14 @@
 
 import Link from "next/link";
 import { Button } from "@heroui/react";
+import { ArrowLeft, Pin } from "lucide-react";
 import { AppHeader } from "../../components/AppHeader";
 import { ChatBox } from "./components/ChatBox";
 import { CompTabs } from "./components/CompTabs";
-import { CompIcon } from "../competition-assets";
 import { Reply } from "./components/Reply";
 import { StatsWidget } from "./components/StatsWidget";
-import { CompetitionAvatar } from "./components/CompetitionAvatar";
-
-const messages = [
-  {
-    name: "Jack",
-    text: "Footy pub crawl next week. Add your name in the kitchen.",
-    reactions: "",
-    time: "5h",
-    image: "imgMitchKHeroUiAvatar.png",
-    colour: "#00d9a5",
-  },
-  {
-    name: "Jack",
-    text: "Season rewards are sorted: winner takes the comp trophy, runner-up gets the bragging rights, wooden spoon wears the donkey hat to the grand final.",
-    reactions: "",
-    time: "4h",
-    image: "imgMitchKHeroUiAvatar.png",
-    colour: "#00d9a5",
-  },
-  {
-    name: "Jack",
-    text: "Grand final party at Harlow, 2pm.",
-    reactions: "",
-    time: "3h",
-    image: "imgMitchKHeroUiAvatar.png",
-    colour: "#00d9a5",
-  },
-];
-
-const compRules = [
-    ["imgCalendar.svg", "Runs Round 0 to Round 24"],
-    ["imgCalendarClock.svg", "Late joiners get zero points for past games"],
-    ["imgAlarmClock.svg", "Missed tips go to the away teams"],
-    ["imgUserPlus.svg", "Users can invite other users"],
-] as const;
+import { CompetitionHeader } from "./components/CompetitionHeader";
+import { compRules, messages } from "./data";
 
 export default function CompetitionsPage() {
   return (
@@ -56,11 +23,11 @@ export default function CompetitionsPage() {
             aria-label="Back to home"
             className="grid size-9 place-items-center rounded-3xl bg-default"
           >
-            <CompIcon name="imgArrowLeft.svg" />
+            <ArrowLeft className="text-accent size-4" aria-hidden="true" />
           </Link>
         }
       />
-      <CompetitionAvatar />
+      <CompetitionHeader />
       <CompTabs selected="home" />
       <div className="flex flex-col gap-4 p-4">
         <StatsWidget />
@@ -78,9 +45,9 @@ export default function CompetitionsPage() {
             Bragging rights included. Blaming the umpires encouraged.
           </p>
           <ul className="flex flex-col gap-2 text-sm font-medium text-muted">
-            {compRules.map(([icon, text]) => (
-              <li key={icon} className="flex items-center gap-2">
-                <CompIcon name={icon} className="shrink-0" />
+            {compRules.map(([Icon, text]) => (
+              <li key={text} className="flex items-center gap-2">
+                <Icon size={16} aria-hidden="true" className="shrink-0" />
                 {text}
               </li>
             ))}
@@ -94,7 +61,7 @@ export default function CompetitionsPage() {
             id="pinned-heading"
             className="flex items-center gap-1 text-base font-semibold!"
           >
-            <CompIcon name="imgPin.svg" />
+            <Pin size={16} aria-hidden="true" />
             Pinned messages
           </h2>
           <div className="flex flex-col gap-2">

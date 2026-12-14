@@ -1,6 +1,6 @@
 import { Avatar, Table } from "@heroui/react";
-import { CompIcon, compImage } from "../../competition-assets";
-import { ArrowUp, ArrowDown, Minus } from "lucide-react";
+import { ArrowDown, ArrowUp, Circle, Minus } from "lucide-react";
+import { compImage } from "../../competition-assets";
 
 type Movement = "up" | "down" | "same";
 
@@ -158,7 +158,12 @@ function ClubCrest({ image }: { image: string }) {
       <Avatar className="size-5">
         <Avatar.Image src={compImage(image)} alt="" />
       </Avatar>
-      <CompIcon name="imgMostTipped.svg" size={20} className="absolute inset-0" />
+      <Circle
+        size={20}
+        strokeWidth={0.5}
+        aria-hidden="true"
+        className="absolute inset-0 text-white"
+      />
     </span>
   );
 }

@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { Button, Tabs } from "@heroui/react";
+import { Tabs } from "@heroui/react";
 import { AppHeader } from "../../../components/AppHeader";
 import { ChatBox } from "../components/ChatBox";
 import { CompTabs } from "../components/CompTabs";
@@ -9,8 +9,8 @@ import { LeadersTable } from "../components/LeadersTable";
 import { LadderTable } from "../components/LadderTable";
 import { WhoTippedWhatTable } from "../components/WhoTippedWhatTable";
 import { InviteSheet } from "../components/InviteSheet";
-import { Settings, ChevronLeft, ArrowLeft } from "lucide-react";
-import { CompetitionAvatar } from "../components/CompetitionAvatar";
+import { ChevronLeft, ArrowLeft } from "lucide-react";
+import { CompetitionHeader } from "../components/CompetitionHeader";
 
 export default function MembersPage() {
   const leaderboardViews = [
@@ -28,26 +28,11 @@ export default function MembersPage() {
             aria-label="Back to competition"
             className="grid size-9 place-items-center rounded-3xl bg-default"
           >
-            <ArrowLeft className="text-accent" />
+            <ArrowLeft className="text-accent size-4" />
           </Link>
         }
       />
-      <div className="flex h-24 items-center justify-between p-4">
-        <CompetitionAvatar className="flex items-center gap-2.5" />
-        <Button
-          isIconOnly
-          variant="secondary"
-          aria-label="Competition settings"
-          className="size-9 min-w-9 rounded-3xl"
-          onPress={() =>
-            window.alert(
-              "Demo only — competition settings aren't available in this prototype.",
-            )
-          }
-        >
-          <Settings />
-        </Button>
-      </div>
+      <CompetitionHeader />
       <CompTabs selected="members" />
       <section className="flex flex-col gap-4 p-4" aria-label="Ladders">
         <Tabs aria-label="Options" className="w-fit">
@@ -75,7 +60,6 @@ export default function MembersPage() {
             <WhoTippedWhatTable />
           </Tabs.Panel>
         </Tabs>
-
         <InviteSheet />
       </section>
       <ChatBox />

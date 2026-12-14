@@ -1,9 +1,8 @@
 "use client";
 
-import Image from "next/image";
 import { Button, ToggleButton, ToggleButtonGroup } from "@heroui/react";
 import { useState } from "react";
-import { compImage } from "../competition-assets";
+import { ChevronLeft, ChevronRight, Circle } from "lucide-react";
 
 export function Round() {
   const [round, setRound] = useState(13);
@@ -13,7 +12,7 @@ export function Round() {
   );
 
   return (
-    <div className="flex flex-col items-center border-b border-border py-4">
+    <div className="flex flex-col items-center border-b border-border py-4 gap-3">
       <span className="text-sm font-semibold leading-[14px]">Round</span>
       <div className="flex items-center gap-1">
         <Button
@@ -23,12 +22,7 @@ export function Round() {
           className="size-12 min-w-12 rounded-full"
           onPress={() => setRound((value) => Math.max(1, value - 1))}
         >
-          <Image
-            src={compImage("home-chevron-left.svg")}
-            alt=""
-            width={16}
-            height={16}
-          />
+          <ChevronLeft size={16} aria-hidden="true" />
         </Button>
         <ToggleButtonGroup
           aria-label="Round selector"
@@ -47,19 +41,16 @@ export function Round() {
               key={number}
               id={String(number)}
               aria-label={`Round ${number}`}
-              className={`relative size-12 min-w-12 rounded-full p-0 text-sm font-semibold ${round === number ? "text-accent" : "text-muted"}`}
+              className={`relative flex flex-col gap-0 size-12 min-w-12 rounded-full text-sm font-semibold leading-4 ${round === number ? "text-accent" : "text-muted"}`}
             >
-              {round === number && (
-                <span className="absolute inset-2 rounded-lg bg-surface-secondary" />
-              )}
+              {round === number && <span className="" />}
               <span className="relative">{number}</span>
               {number === 13 && (
-                <Image
-                  src={compImage("home-current-dot.svg")}
-                  alt="Current round"
-                  width={4}
-                  height={4}
-                  className="absolute bottom-1 left-1/2 size-1 -translate-x-1/2"
+                <Circle
+                  fill="currentColor"
+                  stroke="none"
+                  aria-label="Current round"
+                  className="text-accent size-1.5"
                 />
               )}
             </ToggleButton>
@@ -72,12 +63,7 @@ export function Round() {
           className="size-12 min-w-12 rounded-full"
           onPress={() => setRound((value) => Math.min(24, value + 1))}
         >
-          <Image
-            src={compImage("home-chevron-right.svg")}
-            alt=""
-            width={16}
-            height={16}
-          />
+          <ChevronRight size={16} aria-hidden="true" />
         </Button>
       </div>
     </div>

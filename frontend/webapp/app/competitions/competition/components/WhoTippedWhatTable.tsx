@@ -14,7 +14,8 @@ import {
   Minus,
 } from "lucide-react";
 import { useMemo, useState } from "react";
-import { CompIcon, compImage } from "../../competition-assets";
+import { Drama } from "lucide-react";
+import { compImage } from "../../competition-assets";
 
 type Tip = "correct" | "incorrect" | "no-tip" | "pending" | "home" | "away";
 type Movement = "up" | "down" | "same";
@@ -651,7 +652,7 @@ export function WhoTippedWhatTable() {
       >
         <h2 className="text-base font-semibold leading-6">Round 7</h2>
         <Chip className="h-6 gap-1 rounded-xl bg-warning/10 px-2 text-warning-soft-foreground">
-          <CompIcon name="imgJokerDrama.svg" size={12} />
+          <Drama size={12} aria-hidden="true" />
           <Chip.Label className="text-xs font-medium">
             Joker round · 2x points
           </Chip.Label>
