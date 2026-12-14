@@ -48,7 +48,7 @@ export function ChatComposer({ isOpen, onSend }: ChatComposerProps) {
         aria-label="Send message"
         aria-disabled={!draft.trim()}
       >
-        <Send />
+        <Send className="size-4" />
       </Button>
     </form>
   );

@@ -2,6 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { Avatar, Card } from "@heroui/react";
 import { ChevronRight } from "lucide-react";
+import { compImage } from "../competition-assets";
 
 export type CompetitionCardData = {
   type: "Private" | "Public";
@@ -29,7 +30,7 @@ export function CompetitionCard({ comp }: { comp: CompetitionCardData }) {
             <p className="text-xs leading-4 text-muted">Leader</p>
             <div className="flex items-center gap-1.5">
               <Avatar className="size-6">
-                <Avatar.Image src={comp.avatar} alt="" />
+                <Avatar.Image src={compImage(comp.avatar)} alt="" />
                 <Avatar.Fallback>{comp.leader[0]}</Avatar.Fallback>
               </Avatar>
               <span className="truncate text-xs">{comp.leader}</span>
@@ -54,11 +55,16 @@ export function CompetitionCard({ comp }: { comp: CompetitionCardData }) {
         >
           {comp.name === "MberX" ? (
             <span className="grid size-full place-items-center rounded-full bg-black">
-              <Image src={comp.image} alt="" width={88} height={22} />
+              <Image
+                src={compImage(comp.image)}
+                alt=""
+                width={88}
+                height={22}
+              />
             </span>
           ) : (
             <Image
-              src={comp.image}
+              src={compImage(comp.image)}
               alt=""
               width={128}
               height={128}

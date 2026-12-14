@@ -3,6 +3,7 @@
 import Image from "next/image";
 import { Button, ToggleButton, ToggleButtonGroup } from "@heroui/react";
 import { useState } from "react";
+import { compImage } from "../competition-assets";
 
 export function Round() {
   const [round, setRound] = useState(13);
@@ -23,7 +24,7 @@ export function Round() {
           onPress={() => setRound((value) => Math.max(1, value - 1))}
         >
           <Image
-            src="/competitions/home-chevron-left.svg"
+            src={compImage("home-chevron-left.svg")}
             alt=""
             width={16}
             height={16}
@@ -54,7 +55,7 @@ export function Round() {
               <span className="relative">{number}</span>
               {number === 13 && (
                 <Image
-                  src="/competitions/home-current-dot.svg"
+                  src={compImage("home-current-dot.svg")}
                   alt="Current round"
                   width={4}
                   height={4}
@@ -72,7 +73,7 @@ export function Round() {
           onPress={() => setRound((value) => Math.min(24, value + 1))}
         >
           <Image
-            src="/competitions/home-chevron-right.svg"
+            src={compImage("home-chevron-right.svg")}
             alt=""
             width={16}
             height={16}

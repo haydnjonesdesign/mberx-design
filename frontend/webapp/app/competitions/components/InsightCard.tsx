@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { compImage } from "../competition-assets";
 import { Card, Table } from "@heroui/react";
 
 export type CompetitionInsight = {
@@ -26,7 +27,7 @@ function TeamForm({ form }: { form: string[][] }) {
         >
           <span className="relative size-3.5">
             <Image
-              src={`/competitions/${image}`}
+              src={compImage(image)}
               alt=""
               width={14}
               height={14}
@@ -54,7 +55,7 @@ function TeamCell({
   return (
     <span className="flex min-w-0 items-center gap-2">
       <Image
-        src={`/competitions/${club}`}
+        src={compImage(club)}
         alt=""
         width={32}
         height={32}

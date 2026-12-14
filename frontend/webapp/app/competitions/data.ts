@@ -58,8 +58,8 @@ export const competitions: CompetitionCardData[] = [
     name: "Balwyn Tiiiigs",
     leader: "BobSnail",
     rank: "1/52",
-    avatar: "/competitions/home-leader-1.png",
-    image: "/competitions/home-comp-1.png",
+    avatar: "home-leader-1.png",
+    image: "home-comp-1.png",
     href: "/competitions/competition",
   },
   {
@@ -67,8 +67,8 @@ export const competitions: CompetitionCardData[] = [
     name: "Benders",
     leader: "FrankyTwoShoes",
     rank: "2/6",
-    avatar: "/competitions/home-leader-2.png",
-    image: "/competitions/home-comp-2.png",
+    avatar: "home-leader-2.png",
+    image: "home-comp-2.png",
     href: "/competitions/competition",
   },
   {
@@ -76,8 +76,8 @@ export const competitions: CompetitionCardData[] = [
     name: "MberX",
     leader: "Spencer",
     rank: "57,684/61K",
-    avatar: "/competitions/home-leader-1.png",
-    image: "/competitions/home-comp-3.png",
+    avatar: "home-leader-1.png",
+    image: "home-comp-3.png",
     href: "/competitions/competition",
   },
   {
@@ -85,8 +85,8 @@ export const competitions: CompetitionCardData[] = [
     name: "Callaway Golf",
     leader: "The Shark",
     rank: "247/865",
-    avatar: "/competitions/home-leader-2.png",
-    image: "/competitions/home-comp-4.png",
+    avatar: "home-leader-2.png",
+    image: "home-comp-4.png",
     href: "/competitions/competition",
   },
 ];

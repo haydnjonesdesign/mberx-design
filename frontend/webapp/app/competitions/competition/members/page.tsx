@@ -9,7 +9,7 @@ import { LeadersTable } from "../components/LeadersTable";
 import { LadderTable } from "../components/LadderTable";
 import { WhoTippedWhatTable } from "../components/WhoTippedWhatTable";
 import { InviteSheet } from "../components/InviteSheet";
-import { compImage } from "../competition-assets";
+import { compImage } from "../../competition-assets";
 import { Settings, ChevronLeft, ArrowLeft } from "lucide-react";
 
 export default function MembersPage() {
@@ -35,7 +35,7 @@ export default function MembersPage() {
       <div className="flex h-24 items-center justify-between p-4">
         <div className="flex items-center gap-2.5">
           <Avatar className="size-16 bg-white">
-            <Avatar.Image src={compImage("imgAvatar")} alt="" />
+            <Avatar.Image src={compImage("imgAvatar.png")} alt="" />
             <Avatar.Fallback>B</Avatar.Fallback>
           </Avatar>
           <div>

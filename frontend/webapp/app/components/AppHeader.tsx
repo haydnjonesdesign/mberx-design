@@ -2,6 +2,7 @@ import { Avatar, Button, Tabs, Badge } from "@heroui/react";
 import { Bell } from "lucide-react";
 import type { ReactNode } from "react";
 import Image from "next/image";
+import { compImage } from "../competitions/competition-assets";
 
 type AppHeaderProps = {
   /** Brand or title content, aligned to the start. */
@@ -55,7 +56,7 @@ export function AppHeader({
           className="!static !transform-none h-8 min-h-8 min-w-0 gap-1 rounded-2xl border-0 bg-default px-3 text-sm font-medium text-foreground"
         >
           <Image
-            src="/competitions/home-xcoin.svg"
+            src={compImage("home-xcoin.svg")}
             alt=""
             width={16}
             height={16}

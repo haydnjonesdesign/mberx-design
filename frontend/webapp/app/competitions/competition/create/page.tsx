@@ -1195,7 +1195,7 @@ export default function CreateCompetition() {
                 <Button
                   className={
                     currentStep.key === "members"
-                      ? "h-9 flex-1 rounded-full bg-accent text-accent-foreground "
+                      ? "h-9 flex-1 rounded-full bg-accent text-accent-foreground"
                       : undefined
                   }
                   onPress={prizeIndex !== null ? savePrize : next}
@@ -1226,7 +1226,10 @@ export default function CreateCompetition() {
               <Button variant="secondary" onPress={() => setDiscardOpen(false)}>
                 Keep editing
               </Button>
-              <Button variant="danger" onPress={() => router.push("/")}>
+              <Button
+                variant="danger"
+                onPress={() => router.push("/competitions")}
+              >
                 Discard changes
               </Button>
             </Modal.Footer>

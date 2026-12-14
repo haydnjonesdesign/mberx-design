@@ -1,5 +1,5 @@
 import { Avatar, Surface } from "@heroui/react";
-import { CompIcon, compImage } from "../competition-assets";
+import { CompIcon, compImage } from "../../competition-assets";
 
 function PlayerAvatar({ image, size = 24 }: { image: string; size?: number }) {
   return (
@@ -8,7 +8,7 @@ function PlayerAvatar({ image, size = 24 }: { image: string; size?: number }) {
         width: size,
         height: size,
         flexShrink: 0,
-        ...(image === "imgAvatar" ? { background: "white" } : {}),
+        ...(image === "imgAvatar.png" ? { background: "white" } : {}),
       }}
     >
       <Avatar.Image src={compImage(image)} alt="" />
@@ -67,7 +67,7 @@ export function StatsWidget() {
           label="Leader"
           name="Jack"
           score="36 (102)"
-          image="imgAvatar3"
+          image="imgAvatar3.png"
           className="border-l border-border pl-2"
         />
       </div>
@@ -76,13 +76,13 @@ export function StatsWidget() {
           label="Last Round Winner"
           name="BobSnail"
           score="8/8"
-          image="imgAvatar1"
+          image="imgAvatar1.png"
         />
         <PlayerStat
           label="Last Round Wooden Spoon"
           name="FrankyTwoShoes"
           score="1/8"
-          image="imgAvatar2"
+          image="imgAvatar2.png"
           className="border-l border-border pl-2"
         />
       </div>
@@ -96,12 +96,12 @@ export function StatsWidget() {
           <div className="relative size-5">
             <Avatar className="size-5">
               <Avatar.Image
-                src={compImage("imgClub")}
+                src={compImage("imgClub.png")}
                 alt="Most tipped correct team"
               />
             </Avatar>
             <CompIcon
-              name="imgMostTipped"
+              name="imgMostTipped.svg"
               size={20}
               className="absolute inset-0"
             />
@@ -140,12 +140,12 @@ export function StatsWidget() {
           <div className="relative size-5">
             <Avatar className="size-5">
               <Avatar.Image
-                src={compImage("imgClub1")}
+                src={compImage("imgClub1.png")}
                 alt="Most tipped incorrect team"
               />
             </Avatar>
             <CompIcon
-              name="imgMostTipped"
+              name="imgMostTipped.svg"
               size={20}
               className="absolute inset-0"
             />

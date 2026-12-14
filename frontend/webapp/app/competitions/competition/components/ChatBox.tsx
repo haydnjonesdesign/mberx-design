@@ -7,6 +7,7 @@ import { BottomNavigation } from "../../../components/BottomNavigation";
 import { ChatComposer } from "./ChatComposer";
 import { DemoMessages } from "./DemoMessages";
 import { Message } from "./Message";
+import { compImage } from "../../competition-assets";
 
 const COLLAPSED_HEIGHT = 188;
 const CONTENT_REVEAL_HEIGHT = COLLAPSED_HEIGHT + 48;
@@ -240,7 +241,7 @@ export function ChatBox() {
               height: 80,
               pointerEvents: "none",
               background: "var(--surface)",
-              maskImage: "url('/competitions/expanded-imgLayer.svg')",
+              maskImage: `url('${compImage("expanded-imgLayer.svg")}')`,
               maskSize: "100% 80px",
               transform: "rotate(180deg)",
             }}

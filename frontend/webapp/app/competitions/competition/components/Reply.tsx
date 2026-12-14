@@ -1,6 +1,6 @@
 import Image from "next/image";
 import { Avatar } from "@heroui/react";
-import { compImage } from "../competition-assets";
+import { compImage } from "../../competition-assets";
 
 export type MessageData = {
   name: string;

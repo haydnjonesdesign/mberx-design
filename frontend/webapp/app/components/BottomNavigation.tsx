@@ -1,11 +1,12 @@
 import Image from "next/image";
+import { compImage } from "../competitions/competition-assets";
 
 const navigationItems = [
-  ["Home", "imgMaterialIcons"],
-  ["Games", "imgMdiGamepadVariantOutline"],
-  ["Tipping", "imgMaterialIcons1"],
-  ["The Hub", "imgMaterialIcons2"],
-  ["Rewards", "imgMaterialIcons3"],
+  ["Home", "imgMaterialIcons.svg"],
+  ["Games", "imgMdiGamepadVariantOutline.svg"],
+  ["Tipping", "imgMaterialIcons1.svg"],
+  ["The Hub", "imgMaterialIcons2.svg"],
+  ["Rewards", "imgMaterialIcons3.svg"],
 ] as const;
 
 export function BottomNavigation({ isOpen }: { isOpen: boolean }) {
@@ -21,7 +22,7 @@ export function BottomNavigation({ isOpen }: { isOpen: boolean }) {
           className={`flex flex-col items-center gap-1 px-2 py-4 text-xs whitespace-nowrap ${label === "Tipping" ? "text-accent" : ""}`}
         >
           <Image
-            src={`/competitions/${icon}.svg`}
+            src={compImage(icon)}
             alt=""
             width={24}
             height={24}

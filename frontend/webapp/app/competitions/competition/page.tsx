@@ -5,7 +5,7 @@ import { Avatar, Button } from "@heroui/react";
 import { AppHeader } from "../../components/AppHeader";
 import { ChatBox } from "./components/ChatBox";
 import { CompTabs } from "./components/CompTabs";
-import { CompIcon, compImage } from "./competition-assets";
+import { CompIcon, compImage } from "../competition-assets";
 import { Reply } from "./components/Reply";
 import { StatsWidget } from "./components/StatsWidget";
 
@@ -15,7 +15,7 @@ const messages = [
     text: "Footy pub crawl next week. Add your name in the kitchen.",
     reactions: "",
     time: "5h",
-    image: "imgMitchKHeroUiAvatar",
+    image: "imgMitchKHeroUiAvatar.png",
     colour: "#00d9a5",
   },
   {
@@ -23,7 +23,7 @@ const messages = [
     text: "Season rewards are sorted: winner takes the comp trophy, runner-up gets the bragging rights, wooden spoon wears the donkey hat to the grand final.",
     reactions: "",
     time: "4h",
-    image: "imgMitchKHeroUiAvatar",
+    image: "imgMitchKHeroUiAvatar.png",
     colour: "#00d9a5",
   },
   {
@@ -31,16 +31,16 @@ const messages = [
     text: "Grand final party at Harlow, 2pm.",
     reactions: "",
     time: "3h",
-    image: "imgMitchKHeroUiAvatar",
+    image: "imgMitchKHeroUiAvatar.png",
     colour: "#00d9a5",
   },
 ];
 
 const compRules = [
-  ["imgCalendar", "Runs Round 0 to Round 24"],
-  ["imgCalendarClock", "Late joiners get zero points for past games"],
-  ["imgAlarmClock", "Missed tips go to the away teams"],
-  ["imgUserPlus", "Users can invite other users"],
+    ["imgCalendar.svg", "Runs Round 0 to Round 24"],
+    ["imgCalendarClock.svg", "Late joiners get zero points for past games"],
+    ["imgAlarmClock.svg", "Missed tips go to the away teams"],
+    ["imgUserPlus.svg", "Users can invite other users"],
 ] as const;
 
 export default function CompetitionsPage() {
@@ -55,13 +55,13 @@ export default function CompetitionsPage() {
             aria-label="Back to home"
             className="grid size-9 place-items-center rounded-3xl bg-default"
           >
-            <CompIcon name="imgArrowLeft" />
+            <CompIcon name="imgArrowLeft.svg" />
           </Link>
         }
       />
       <div className="flex h-24 items-center gap-2.5 p-4">
         <Avatar className="size-16 bg-white">
-          <Avatar.Image src={compImage("imgAvatar")} alt="" />
+          <Avatar.Image src={compImage("imgAvatar.png")} alt="" />
           <Avatar.Fallback>B</Avatar.Fallback>
         </Avatar>
         <div>
@@ -106,7 +106,7 @@ export default function CompetitionsPage() {
             id="pinned-heading"
             className="flex items-center gap-1 text-base font-semibold!"
           >
-            <CompIcon name="imgPin" />
+            <CompIcon name="imgPin.svg" />
             Pinned messages
           </h2>
           <div className="flex flex-col gap-2">

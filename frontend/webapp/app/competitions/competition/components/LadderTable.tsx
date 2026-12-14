@@ -11,7 +11,7 @@ import {
   Trophy,
 } from "lucide-react";
 import { useMemo, useState } from "react";
-import { compImage } from "../competition-assets";
+import { compImage } from "../../competition-assets";
 
 type Player = {
   name: string;
@@ -407,7 +407,7 @@ export function LadderTable() {
                         <span className="flex min-w-0 items-center gap-2">
                           <Avatar className="size-8 shrink-0">
                             <Avatar.Image
-                              src={compImage(`imgMemberAvatar${player.avatar}`)}
+                              src={compImage(`imgMemberAvatar${player.avatar}.png`)}
                               alt=""
                             />
                             <Avatar.Fallback>{player.name[0]}</Avatar.Fallback>
