@@ -1,13 +1,14 @@
 "use client";
 
 import Link from "next/link";
-import { Avatar, Button } from "@heroui/react";
+import { Button } from "@heroui/react";
 import { AppHeader } from "../../components/AppHeader";
 import { ChatBox } from "./components/ChatBox";
 import { CompTabs } from "./components/CompTabs";
-import { CompIcon, compImage } from "../competition-assets";
+import { CompIcon } from "../competition-assets";
 import { Reply } from "./components/Reply";
 import { StatsWidget } from "./components/StatsWidget";
+import { CompetitionAvatar } from "./components/CompetitionAvatar";
 
 const messages = [
   {
@@ -59,20 +60,7 @@ export default function CompetitionsPage() {
           </Link>
         }
       />
-      <div className="flex h-24 items-center gap-2.5 p-4">
-        <Avatar className="size-16 bg-white">
-          <Avatar.Image src={compImage("imgAvatar.png")} alt="" />
-          <Avatar.Fallback>B</Avatar.Fallback>
-        </Avatar>
-        <div>
-          <h1 className="text-[18px]! leading-5! tracking-normal!">
-            Balwyn Tiiiigs
-          </h1>
-          <p className="mt-0.5 text-[10px] font-semibold leading-[11px] text-muted">
-            Public
-          </p>
-        </div>
-      </div>
+      <CompetitionAvatar />
       <CompTabs selected="home" />
       <div className="flex flex-col gap-4 p-4">
         <StatsWidget />

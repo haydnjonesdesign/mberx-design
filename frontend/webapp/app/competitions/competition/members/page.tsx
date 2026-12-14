@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { Avatar, Button, Tabs } from "@heroui/react";
+import { Button, Tabs } from "@heroui/react";
 import { AppHeader } from "../../../components/AppHeader";
 import { ChatBox } from "../components/ChatBox";
 import { CompTabs } from "../components/CompTabs";
@@ -9,8 +9,8 @@ import { LeadersTable } from "../components/LeadersTable";
 import { LadderTable } from "../components/LadderTable";
 import { WhoTippedWhatTable } from "../components/WhoTippedWhatTable";
 import { InviteSheet } from "../components/InviteSheet";
-import { compImage } from "../../competition-assets";
 import { Settings, ChevronLeft, ArrowLeft } from "lucide-react";
+import { CompetitionAvatar } from "../components/CompetitionAvatar";
 
 export default function MembersPage() {
   const leaderboardViews = [
@@ -33,20 +33,7 @@ export default function MembersPage() {
         }
       />
       <div className="flex h-24 items-center justify-between p-4">
-        <div className="flex items-center gap-2.5">
-          <Avatar className="size-16 bg-white">
-            <Avatar.Image src={compImage("imgAvatar.png")} alt="" />
-            <Avatar.Fallback>B</Avatar.Fallback>
-          </Avatar>
-          <div>
-            <h1 className="text-[18px]! leading-5! tracking-normal!">
-              Balwyn Tiiiigs
-            </h1>
-            <p className="mt-0.5 text-[10px] font-semibold leading-[11px] text-muted">
-              Public
-            </p>
-          </div>
-        </div>
+        <CompetitionAvatar className="flex items-center gap-2.5" />
         <Button
           isIconOnly
           variant="secondary"
