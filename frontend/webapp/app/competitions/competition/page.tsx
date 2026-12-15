@@ -9,7 +9,7 @@ import { CompTabs } from "./components/CompTabs";
 import { Reply } from "./components/Reply";
 import { StatsWidget } from "./components/StatsWidget";
 import { CompetitionHeader } from "./components/CompetitionHeader";
-import { compRules, messages } from "./data";
+import { compRules, messages } from "./messages-data";
 
 export default function CompetitionsPage() {
   return (
