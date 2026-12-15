@@ -69,11 +69,9 @@ export default function CompetitionsPage() {
         <Header title="Competitions" />
         <div className="flex flex-col gap-6 px-4 pb-32">
           <Link
-            aria-label="Go to Acme Creator Hub (opens in new tab)"
+            aria-label="View competition invitations"
             className="text-sm"
-            href="https://heroui.com"
-            rel="noopener noreferrer"
-            target="_blank"
+            href="/competitions/invitations"
           >
             <Card>
               <Card.Header>
